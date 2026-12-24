@@ -42,7 +42,7 @@ Terr.build=function(scene,q){
    vec2 u1=vWp.xz*.31,u2=vWp.xz*.057;float far=smoothstep(14.,90.,dist);
    #define TX(t) mix(texture2D(t,u1),texture2D(t,u2),far*.72)
    vec4 g=TX(t_grass);g.rgb*=g.rgb;g.rgb=mix(vec3(dot(g.rgb,vec3(.4,.5,.1))),g.rgb,.72)*vec3(.40,.46,.50);g.rgb*=grassTint(vWp.xz,b,y);{float lf=clamp(max(b.r,smoothstep(-120.,-320.,vWp.z)*(1.-b.g))*smoothstep(.42,.62,mn2*.6+mn*.4)*1.3,0.,.85);vec4 l=TX(t_leaf);l.rgb*=l.rgb;l.rgb*=mix(vec3(.62,.50,.36),vec3(.40,.42,.26),b.r);g=mix(g,l,lf*smoothstep(.2,.6,l.a+lf*.4));}
-   {float fm=smoothstep(350.,250.,length(vWp.xz-vec2(-330.,860.))+mn*40.);g.rgb=mix(g.rgb,vec3(.62,.21,.008)*(.45+.9*g.a),fm*(.18+.62*smoothstep(8.,45.,distance(cameraPosition,vWp)))*smoothstep(.30,.55,mn2*.5+mn*.5));}vec4 d=TX(t_dirt);d.rgb*=d.rgb;d.rgb=mix(vec3(dot(d.rgb,vec3(.4,.5,.1))),d.rgb,.55)*vec3(1.5,1.18,.92);vec4 sa=TX(t_sand);sa.rgb*=sa.rgb;sa.rgb*=vec3(1.65,1.38,1.04);sa.rgb=mix(sa.rgb,sa.rgb*vec3(1.05,.78,.55),b.g);
+   {float fm=smoothstep(350.,250.,length(vWp.xz-vec2(-330.,860.))+mn*40.);g.rgb=mix(g.rgb,vec3(.62,.21,.008)*(.45+.9*g.a),fm*(.18+.62*smoothstep(8.,45.,distance(cameraPosition,vWp)))*smoothstep(.30,.55,mn2*.5+mn*.5));}g.rgb*=mix(.50,.98,smoothstep(.25,.75,mn2*.65+mn*.35));vec4 d=TX(t_dirt);d.rgb*=d.rgb;d.rgb=mix(vec3(dot(d.rgb,vec3(.4,.5,.1))),d.rgb,.55)*vec3(1.16,.88,.66)*(.7+.5*mn2);vec4 sa=TX(t_sand);sa.rgb*=sa.rgb;sa.rgb*=vec3(1.65,1.38,1.04);sa.rgb=mix(sa.rgb,sa.rgb*vec3(1.05,.78,.55),b.g);
    vec3 w=abs(n);w=pow(w,vec3(5.));w/=w.x+w.y+w.z;const float rs=.13;float rf=smoothstep(12.,90.,dist);vec4 ro=vec4(0.);
    #define TRI(s) (texture2D(t_rock,vWp.zy*s)*w.x+texture2D(t_rock,vWp.xz*s)*w.y+texture2D(t_rock,vWp.xy*s)*w.z)
    #ifdef DETAIL
@@ -50,7 +50,7 @@ Terr.build=function(scene,q){
    #else
     ro=TRI(.05);
    #endif
-   ro.rgb*=ro.rgb;ro.rgb*=vec3(1.12,1.06,.98);
+   ro.rgb*=ro.rgb;ro.rgb*=vec3(.86,.80,.74);ro.rgb*=.55+.9*ro.a;
    float band=texture2D(uNoise,vec2(y*.03+mn*.25,.3)).g;ro.rgb=mix(ro.rgb,ro.rgb*mix(vec3(1.45,.76,.47),vec3(1.55,1.06,.7),band),b.g);
    ro.rgb=mix(ro.rgb,ro.rgb*vec3(.72,.95,.5),b.r*.7*mn2+.35*smoothstep(90.,20.,y)*mn2*(1.-b.g));ro.rgb*=.44+.4*mn;
    float dv=length(vWp.xz-vec2(${VOLC.x}.,${VOLC.z}.));float vol=smoothstep(330.,150.,dv);ro.rgb=mix(ro.rgb,ro.rgb*vec3(.62,.5,.47),vol);
@@ -71,7 +71,7 @@ Terr.build=function(scene,q){
      wn+=kr*(1.-snow*.6)*1.35*(1.-rf*.8)*(vec3(0.,a.y,a.x)*w.x+vec3(bb.x,0.,bb.y)*w.y+vec3(cc.x,cc.y,0.)*w.z);}
     tN=normalize(wn);
    #else
-    tN=n;
+    tN=n;{vec3 px=dFdx(vWp),py=dFdy(vWp);float hb=hgt*mix(.10,.55,kr)*(1.+far*5.*kr),h1=dFdx(hb),h2=dFdy(hb);vec3 r1=cross(py,n),r2=cross(n,px);float dt=dot(px,r1);if(abs(dt)>1e-9)tN=normalize(mix(normalize(abs(dt)*n-sign(dt)*(h1*r1+h2*r2)),n,smoothstep(500.,1100.,dist)));}
    #endif
    vec2 cp=(vWp.xz+uLightDir.xz/max(uLightDir.y,.2)*300.)*.00042+vec2(uTime*.00042,uTime*.00017)*2.;
    tE+=uHor*pud*.35;tCS=mtnSh(vWp)*(1.-.55*smoothstep(1.02-uCloud,1.2-uCloud,texture2D(uNoise,cp).r*.7+texture2D(uNoise,cp*3.1).r*.3));

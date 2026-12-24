@@ -31,7 +31,8 @@ const NEV={x:-820,z:-760},CENS=[[890,500,23],[1035,610,21],[950,700,17],[1080,47
 // pozas termales en terrazas
 const POZAS=[...Array(9)].map((_,i)=>({x:-560+Math.sin(i*1.9)*20+i*3,z:-372+i*21,r:9+(i*5)%5,h:74-i*7}));
 const REG=[['Pozas termales',-545,-285],['Campos de cempasúchil',-330,860],['Bosque de las monarcas',820,-640],['Tierra de cenotes',960,520],['Barrancas',-1060,520],['Costa del jade',1330,60]];
-const VILLAGE={x:10,z:205,r:36,h:12.5},GATE={x:-215,z:165,r:13},MIC={x:1480,z:1480,h:8};
+const VILLAGE={x:10,z:205,r:36,h:12.5},GATE={x:-215,z:165,r:13},MIC={x:1480,z:1480,h:8},MIN_={x:-1480,z:1480},CANCHA={x:-180,z:112,y:11.7};
+const BOCAS=[[-105,10,'Mina de la pradera',9.4],[430,440,'Gruta de la selva',18],[-430,180,'Tiro del desierto',22]];
 const RIVERS=[[[464,-203],[430,-155],[385,-100],[330,10]],[[290,215],[345,330],[310,470],[330,640],[430,780],[440,1000],[520,1200],[500,1500]]];
 function segDist(px,pz,a,b){const dx=b[0]-a[0],dz=b[1]-a[1],t=clamp(((px-a[0])*dx+(pz-a[1])*dz)/(dx*dx+dz*dz),0,1);return Math.hypot(px-a[0]-dx*t,pz-a[1]-dz*t)}
 function riverDist(x,z){let d=1e9;for(const r of RIVERS)for(let i=0;i<r.length-1;i++)d=Math.min(d,segDist(x,z,r[i],r[i+1]));return d}
@@ -64,7 +65,7 @@ function rawH(x,z){
  h=lerp(-26+6*fbm(x*.01,z*.01,2),h,land);
  for(const s of SHRINES){const d=Math.hypot(x-s.x,z-s.z);if(d<s.r*1.9&&s.id!=1&&s.id!=4&&s.id!=5)h=lerp(h,s.h,smooth(s.r*1.9,s.r,d))}
  for(const c of CENS){const d=Math.hypot(x-c[0],z-c[1])+1.6*noise(x*.13,z*.13);if(d<c[2]+3)h=lerp(h,-9+3*(d/c[2])**2,smooth(c[2]+1.6,c[2]-1.2,d))}
- {const d=Math.hypot(x-VILLAGE.x,z-VILLAGE.z);if(d<64)h=lerp(h,VILLAGE.h,smooth(64,37,d))}{const d=Math.hypot(x-GATE.x,z-GATE.z);if(d<30)h=lerp(h,14,smooth(30,12,d))}
+ {const d=Math.hypot(x-VILLAGE.x,z-VILLAGE.z);if(d<64)h=lerp(h,VILLAGE.h,smooth(64,37,d))}{const d=Math.hypot(x-GATE.x,z-GATE.z);if(d<30)h=lerp(h,14,smooth(30,12,d))}{const d=Math.max(Math.abs(x-CANCHA.x)-24,Math.abs(z-CANCHA.z)-15,0);if(d<22)h=lerp(h,CANCHA.y-.25,smooth(22,1,d))}for(const b of BOCAS){const d=Math.hypot(x-b[0],z-b[1]-1);if(d<20)h=lerp(h,b[3],smooth(20,8,d))}
  {const d=Math.hypot(x-MIC.x,z-MIC.z);if(d<95)h=d<32?MIC.h+.12*noise(x*.3,z*.3):d<62?MIC.h+30*smooth(32,40,d)+7*Math.abs(noise(x*.09,z*.09))*smooth(32,40,d):lerp(MIC.h+30,-24,smooth(62,92,d))}
  return h}
 
@@ -76,5 +77,5 @@ function worldRows(a,b){const h=new Float32Array((b-a)*HN);for(let j=a;j<b;j++)f
 function bioRows(a,b){const o=new Uint8Array((b-a)*BN*4);const box=PATHS.map(p=>[Math.min(...p.map(q=>q[0]))-12,Math.max(...p.map(q=>q[0]))+12,Math.min(...p.map(q=>q[1]))-12,Math.max(...p.map(q=>q[1]))+12]);
  for(let j=a;j<b;j++)for(let i=0;i<BN;i++){const x=(i+.5)*W/BN-W/2,z=(j+.5)*W/BN-W/2,w=biomeW(x,z),q=((j-a)*BN+i)*4;let pd=1e9;PATHS.forEach((p,n)=>{const c=box[n];if(x<c[0]||x>c[1]||z<c[2]||z>c[3])return;for(let k=0;k<p.length-1;k++)pd=Math.min(pd,segDist(x,z,p[k],p[k+1]))});if(pd<20)pd+=5*noise(x*.05,z*.05);
   const vd=Math.hypot(x-VILLAGE.x,z-VILLAGE.z),path=Math.max(smooth(4.2,1.6,pd),smooth(18,13,vd+2*noise(x*.2,z*.2)));let sh=1;for(const s of SHRINES)sh*=smooth(s.r*.55,s.r*.95,Math.hypot(x-s.x,z-s.z));for(const p of POZAS)sh*=smooth(p.r*1.1,p.r*1.6,Math.hypot(x-p.x,z-p.z));
-  o[q]=w.J*255;o[q+1]=Math.max(w.D,w.B)*255;o[q+2]=path*255;o[q+3]=sh*(1-smooth(110,96,Math.hypot(x-MIC.x,z-MIC.z)))*(1-smooth(15,9,Math.hypot(x-GATE.x,z-GATE.z)))*255}return o}
+  o[q]=w.J*255;o[q+1]=Math.max(w.D,w.B)*255;o[q+2]=path*255;o[q+3]=sh*(1-smooth(110,96,Math.hypot(x-MIC.x,z-MIC.z)))*(1-smooth(15,9,Math.hypot(x-GATE.x,z-GATE.z)))*smooth(20,24,Math.abs(x-CANCHA.x)+(Math.abs(z-CANCHA.z)>14?9:0))*BOCAS.reduce((s,b)=>s*smooth(4,7,Math.hypot(x-b[0],z-b[1]-2)),1)*255}return o}
 if(typeof window==='undefined')self.onmessage=e=>{const[k,a,b]=e.data,r=k=='h'?worldRows(a,b):bioRows(a,b);self.postMessage([k,a,r],[r.buffer])};

@@ -3,14 +3,15 @@ const V3=THREE.Vector3;
 const HM=new Float32Array(HN*HN), BIO=new Uint8Array(BN*BN*4);
 // caché local para que las siguientes cargas sean rápidas
 const Disk={db:null,open(){return new Promise(r=>{try{const q=indexedDB.open('zelxica',1);q.onupgradeneeded=()=>q.result.createObjectStore('k');q.onsuccess=()=>{Disk.db=q.result;r()};q.onerror=()=>r();setTimeout(r,1500)}catch(e){r()}})},get(k){return new Promise(r=>{if(!Disk.db)return r(null);try{const q=Disk.db.transaction('k').objectStore('k').get(k);q.onsuccess=()=>r(q.result||null);q.onerror=()=>r(null)}catch(e){r(null)}})},put(k,v){try{Disk.db&&Disk.db.transaction('k','readwrite').objectStore('k').put(v,k)}catch(e){}}};
-const WVER='w3';
+const WVER='w4';
 async function buildWorld(tick){const c=await Disk.get('mundo');if(c&&c.v==WVER&&c.h.length==HM.length&&c.b.length==BIO.length){HM.set(c.h);BIO.set(c.b);return}
  const jobs=[];for(let a=0;a<HN;a+=48)jobs.push(['h',a,Math.min(HN,a+48)]);for(let a=0;a<BN;a+=64)jobs.push(['b',a,Math.min(BN,a+64)]);const tot=jobs.length;let done=0;const put=(k,a,r)=>{k=='h'?HM.set(r,a*HN):BIO.set(r,a*BN*4);done++;tick(done/tot)};
  const nw=Math.max(1,Math.min(8,(navigator.hardwareConcurrency||4)-1));let ok=false;try{ok=await new Promise(res=>{let live=0,bad=false;const fail=()=>{bad=true;res(false)};for(let i=0;i<nw;i++){const w=new Worker('js/altura.js');live++;const nx=()=>{if(bad)return w.terminate();const j=jobs.shift();if(!j){w.terminate();if(--live==0)res(true);return}w._j=j;w.postMessage(j)};w.onmessage=e=>{put(...e.data);nx()};w.onerror=()=>{if(w._j)jobs.push(w._j);fail()};nx()}})}catch(e){}
  if(!ok)while(jobs.length){const[k,a,b]=jobs.shift();put(k,a,k=='h'?worldRows(a,b):bioRows(a,b));await new Promise(r=>setTimeout(r,0))}
  for(let j=0;j<BN;j++)for(let i=0;i<BN;i++){const x=(i+.5)*W/BN-W/2,z=(j+.5)*W/BN-W/2,h=hAt(x,z),q=(j*BN+i)*4,D=BIO[q+1]/255;if(h<=1.5)BIO[q+2]=0;const path=BIO[q+2]/255;BIO[q+3]*=h<1.6||h>165?0:smooth(1.6,3.2,h)*smooth(.72,.86,nAt(x,z).y)*(1-D*.94)*smooth(165,110,h)*(1-path)}
  Disk.put('mundo',{v:WVER,h:HM.slice(),b:BIO.slice()})}
-function hAt(x,z){let u=(x+W/2)/CELL-.5,v=(z+W/2)/CELL-.5;u=clamp(u,0,HN-1.001);v=clamp(v,0,HN-1.001);const i=u|0,j=v|0,a=u-i,b=v-j,k=j*HN+i;
+let CUEVA=null;
+function hAt(x,z){if(CUEVA&&x<-1390&&z>1390)return CUEVA(x,z);let u=(x+W/2)/CELL-.5,v=(z+W/2)/CELL-.5;u=clamp(u,0,HN-1.001);v=clamp(v,0,HN-1.001);const i=u|0,j=v|0,a=u-i,b=v-j,k=j*HN+i;
  return (HM[k]*(1-a)+HM[k+1]*a)*(1-b)+(HM[k+HN]*(1-a)+HM[k+HN+1]*a)*b}
 const _n=new V3();
 function nAt(x,z,o=_n){const e=CELL;return o.set(hAt(x-e,z)-hAt(x+e,z),2*e,hAt(x,z-e)-hAt(x,z+e)).normalize()}
@@ -41,6 +42,10 @@ vec3 applyFog(vec3 c){float d=length(vFogV);vec3 r=vFogV/d;float y0=cameraPositi
 #endif`;
 C.fog_fragment='';
 C.opaque_fragment+='\n#ifdef USE_FOG\ngl_FragColor.rgb=applyFog(gl_FragColor.rgb);\n#endif\n';
+// en teléfonos el color se afina aquí, sin pasos extra: más contraste y saturación
+C.tonemapping_fragment=`#if defined( TONE_MAPPING )
+ gl_FragColor.rgb=toneMapping(gl_FragColor.rgb);{vec3 c=gl_FragColor.rgb;c=mix(vec3(dot(c,vec3(.25,.65,.1))),c,1.2);c=clamp(c,0.,1.);gl_FragColor.rgb=mix(c,c*c*(3.-2.*c),.34);}
+#endif`;
 // aplica los uniformes globales a un material y permite parches de código
 function patch(m,fn,key){m.onBeforeCompile=s=>{for(const k in U)s.uniforms[k]=U[k];fn&&fn(s);for(const k of['vertexShader','fragmentShader'])s[k]=s[k].replace(/#define (STANDARD|LAMBERT)/,'\n$&')};m.customProgramCacheKey=()=>key||'base';return m}
 const rep=(s,w,a,b)=>{s[w]=s[w].replace(a,b)};
@@ -56,7 +61,7 @@ const GLSL_MTN=`float mtnSh(vec3 p){float s=1.,t=16.;for(int i=0;i<9;i++){vec3 q
 // --- calidad ---
 const TOUCH=matchMedia('(pointer:coarse)').matches;
 const TIERS=[ // baja, media, alta, ultra
- {n:'Baja',px:.7,shadow:1024,sr:34,grass:9000,gs:44,trees:42,post:0,refl:0,far:900,cell:1.35,flow:900},
+ {n:'Baja',px:.7,shadow:1024,sr:34,grass:9500,gs:36,trees:42,post:0,refl:0,far:900,cell:1.35,flow:900},
  {n:'Media',px:.85,shadow:1536,sr:48,grass:22000,gs:64,trees:62,post:1,refl:0,far:1400,cell:1.1,flow:2200},
  {n:'Alta',px:1,shadow:2048,sr:62,grass:46000,gs:84,trees:95,post:1,refl:1,far:2200,cell:1,flow:4500},
  {n:'Ultra',px:1.5,shadow:4096,sr:80,grass:95000,gs:110,trees:130,post:1,refl:1,far:2600,cell:1,flow:8000}];
