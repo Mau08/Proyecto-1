@@ -38,7 +38,7 @@ G.think=function(e,dt){const S=Math.sin;
    if(e.t<0){e.st='chase';e.cd=2.2+R()*1.6}}break}
  // física
  for(const o of G.en)if(o!==e&&!o.dead&&!o.pts){const X=e.x-o.x,Z=e.z-o.z,q=Math.hypot(X,Z),m=e.rad+o.rad+.35;if(q<m&&q>.01){e.x+=X/q*(m-q)*.3;e.z+=Z/q*(m-q)*.3}}
- const k=e.fly?3:8;if(!(e.st=='spec'&&e.mv=='slam')){e.vx=damp(e.vx,mvx*sp,k,dt);e.vz=damp(e.vz,mvz*sp,k,dt)}const nx=e.x+e.vx*dt,nz=e.z+e.vz*dt;if(e.fly||hAt(nx,nz)>-.9){e.x=nx;e.z=nz}if(!e.fly)pushOut(e,e.rad);const g=groundAt(e.x,e.z,e.y+.3);
+ const k=e.fly?3:8;if(!(e.st=='spec'&&e.mv=='slam')){e.vx=damp(e.vx,mvx*sp,k,dt);e.vz=damp(e.vz,mvz*sp,k,dt)}const nx=e.x+e.vx*dt,nz=e.z+e.vz*dt;if(e.fly||hAt(nx,nz)>-.9){e.x=nx;e.z=nz}if(G.fight&&!G.fight.rem&&!e.amb){const s=G.fight.s,X=e.x-s.x,Z=e.z-s.z,q=Math.hypot(X,Z),m=s.r+4;if(q>m){e.x=s.x+X/q*m;e.z=s.z+Z/q*m}}if(!e.fly)pushOut(e,e.rad);const g=groundAt(e.x,e.z,e.y+.3);
  if(e.fly){if(e.st!='dive')e.y=damp(e.y,Math.max(g,0)+(e.boss?4.2:2.6)+S(G.t*2+e.ph)*.5,2.4,dt)}else{e.vy-=22*dt;e.y+=e.vy*dt;if(e.y<g||(e.vy<=0&&e.y-g<.5)){e.y=g;e.vy=0}}
  if(face!=null)e.yaw+=angDiff(e.yaw,face)*(1-Math.exp(-(e.st=='swing'?2:8)*dt));
 };
