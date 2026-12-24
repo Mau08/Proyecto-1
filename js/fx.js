@@ -31,7 +31,7 @@ class Pool{constructor(scene,n,add){this.n=n;this.i=0;this.L=[...Array(n)].map((
    #include <tonemapping_fragment>
    #include <colorspace_fragment>
    }`});this.o=new THREE.Points(g,m);this.o.frustumCulled=false;this.o.renderOrder=add?5:4;this.o.layers.set(2);scene.add(this.o)}
- add(x,y,z,vx,vy,vz,l,s,c,o){const q=this.L[this.i=(this.i+1)%this.n];q.x=x;q.y=y;q.z=z;q.vx=vx;q.vy=vy;q.vz=vz;q.l=q.L=l;q.s=s;q.c=c;q.g=o?.g||0;q.gr=o?.gr||0;q.dr=o?.dr||0;q.a=o?.a??1}
+ add(x,y,z,vx,vy,vz,l,s,c,o){if(!isFinite(x+y+z+vx+vy+vz))return;const q=this.L[this.i=(this.i+1)%this.n];q.x=x;q.y=y;q.z=z;q.vx=vx;q.vy=vy;q.vz=vz;q.l=q.L=l;q.s=s;q.c=c;q.g=o?.g||0;q.gr=o?.gr||0;q.dr=o?.dr||0;q.a=o?.a??1}
  up(dt){const{p,c,s}=this;for(let i=0;i<this.n;i++){const q=this.L[i];if(q.l<=0){s[i]=0;continue}q.l-=dt;q.vy-=q.g*dt;const k=1-q.dr*dt;q.vx*=k;q.vy*=k;q.vz*=k;q.x+=q.vx*dt;q.y+=q.vy*dt;q.z+=q.vz*dt;const t=Math.max(0,q.l/q.L);p[i*3]=q.x;p[i*3+1]=q.y;p[i*3+2]=q.z;c[i*4]=q.c[0];c[i*4+1]=q.c[1];c[i*4+2]=q.c[2];c[i*4+3]=q.a*Math.min(1,t*2.2)*Math.min(1,(1-t)*9+.15);s[i]=q.s*(1+q.gr*(1-t))}
   for(const k of['position','col','sz'])this.g.attributes[k].needsUpdate=true}}
 Pool.uS={value:900};
