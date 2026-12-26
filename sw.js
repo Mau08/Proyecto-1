@@ -1,4 +1,4 @@
-const N='teo-7be005be',L=["/","/three.js?v=7be005be","/juego.js?v=7be005be","/app.webmanifest","/img/icono192.png","/img/relieve.webp","/letra/staatliches400.woff2","/letra/barlow500.woff2","/letra/barlow600.woff2","/letra/barlow700.woff2"];
+const N='teo-0b912c8d',L=["/","/three.js?v=0b912c8d","/juego.js?v=0b912c8d","/app.webmanifest","/img/icono192.png","/img/relieve.webp","/letra/staatliches400.woff2","/letra/barlow500.woff2","/letra/barlow600.woff2","/letra/barlow700.woff2"];
 addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>Promise.all(L.map(u=>fetch(u,{cache:'reload'}).then(r=>{if(!r.ok)throw 0;return c.put(u,r)})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('teo-')&&x!==N).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 /* la página se pide primero a la red (máximo 2.5 s) para tener la última versión; lo demás sale de lo guardado */
