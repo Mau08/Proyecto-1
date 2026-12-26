@@ -1,7 +1,9 @@
-const N='teo-0b912c8d',L=["/","/three.js?v=0b912c8d","/juego.js?v=0b912c8d","/app.webmanifest","/img/icono192.png","/img/relieve.webp","/letra/staatliches400.woff2","/letra/barlow500.woff2","/letra/barlow600.woff2","/letra/barlow700.woff2"];
-addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>Promise.all(L.map(u=>fetch(u,{cache:'reload'}).then(r=>{if(!r.ok)throw 0;return c.put(u,r)})))).then(()=>skipWaiting())));
-addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('teo-')&&x!==N).map(x=>caches.delete(x)))).then(()=>clients.claim())));
-/* la página se pide primero a la red (máximo 2.5 s) para tener la última versión; lo demás sale de lo guardado */
+const N='teo-4726fba2',L=["/","/three.js?v=4726fba2","/juego.js?v=4726fba2","/app.webmanifest","/img/icono192.png","/img/relieve.webp","/letra/staatliches400.woff2","/letra/barlow500.woff2","/letra/barlow600.woff2","/letra/barlow700.woff2"];
+addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>Promise.all(L.map((u,i)=>fetch(u,{cache:'reload'}).then(r=>{if(!r.ok)throw 0;return c.put(u,r)}).catch(x=>{if(i<3)throw x})))).then(()=>skipWaiting())));
+addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('teo-')&&x!==N).map(x=>caches.delete(x)))).then(()=>clients.claim()).then(()=>{avisa()})));
+async function avisa(){/* avisa a cada ventana abierta; la que no contesta es de una versión que no sabe actualizarse y se recarga */
+ for(const c of await clients.matchAll({type:'window'})){const ok=await new Promise(s=>{const m=new MessageChannel();m.port1.onmessage=()=>s(true);c.postMessage({nv:N.slice(4)},[m.port2]);setTimeout(()=>s(false),6000)});if(!ok&&new URL(c.url).pathname==='/')c.navigate(c.url).catch(()=>{})}}
+/* la página se pide primero a la red (máximo 7 s) para tener la última versión; lo demás sale de lo guardado */
 addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.pathname.startsWith('/api/'))return;
- if(e.request.mode==='navigate'){e.respondWith((async()=>{const g=()=>caches.match('/',{cacheName:N});try{const r=await Promise.race([fetch(e.request),new Promise((_,x)=>setTimeout(x,2500))]);if(r.ok)return r;return await g()||r}catch(_){return await g()||Response.error()}})());return}
+ if(e.request.mode==='navigate'){e.respondWith((async()=>{const g=()=>caches.match('/',{cacheName:N});try{const r=await Promise.race([fetch(e.request),new Promise((_,x)=>setTimeout(x,7000))]);if(r.ok)return r;return await g()||r}catch(_){return await g()||Response.error()}})());return}
  e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
