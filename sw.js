@@ -1,4 +1,4 @@
-const N='teo-4726fba2',L=["/","/three.js?v=4726fba2","/juego.js?v=4726fba2","/app.webmanifest","/img/icono192.png","/img/relieve.webp","/letra/staatliches400.woff2","/letra/barlow500.woff2","/letra/barlow600.woff2","/letra/barlow700.woff2"];
+const N='teo-a4cbfc80',L=["/","/three.js?v=a4cbfc80","/juego.js?v=a4cbfc80","/app.webmanifest","/img/icono192.png","/img/relieve.webp","/letra/staatliches400.woff2","/letra/barlow500.woff2","/letra/barlow600.woff2","/letra/barlow700.woff2"];
 addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>Promise.all(L.map((u,i)=>fetch(u,{cache:'reload'}).then(r=>{if(!r.ok)throw 0;return c.put(u,r)}).catch(x=>{if(i<3)throw x})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('teo-')&&x!==N).map(x=>caches.delete(x)))).then(()=>clients.claim()).then(()=>{avisa()})));
 async function avisa(){/* avisa a cada ventana abierta; la que no contesta es de una versión que no sabe actualizarse y se recarga */
