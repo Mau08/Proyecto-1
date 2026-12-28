@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-nube="1" data-voz="07614211" data-ver="27 de diciembre a las 4:59 p.m."><head><meta charset="utf-8">
+<html lang="es" data-nube="1" data-voz="07614211" data-ver="27 de diciembre a las 6:16 p.m."><head><meta charset="utf-8">
 <title>Guerra de dioses</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#0b0f15"><meta name="description" content="Guerra de dioses: juego de peleas de dioses para celular"><link rel="manifest" href="/app.webmanifest"><link rel="icon" href="/img/icono192.png?h=6f1f74f4"><link rel="apple-touch-icon" href="/img/icono192.png?h=6f1f74f4"><meta name="apple-mobile-web-app-capable" content="yes"><meta property="og:type" content="website"><meta property="og:title" content="Guerra de dioses"><meta property="og:description" content="42 dioses, campaña con historia, arena con ranking y pelea en vivo con amigos."><meta property="og:image" content="https://guerra-de-dioses.maucasares8.workers.dev/img/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><style>@font-face{font-family:Staatliches;font-weight:400;font-display:swap;src:url(/letra/staatliches400.woff2) format("woff2")}@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(/letra/barlow500.woff2) format("woff2")}@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(/letra/barlow600.woff2) format("woff2")}@font-face{font-family:Barlow;font-weight:700;font-display:swap;src:url(/letra/barlow700.woff2) format("woff2")}</style>
@@ -154,7 +154,7 @@ img[src=""]{visibility:hidden}
 <style>
 #modal{z-index:30;background:#07090de8;align-items:center;justify-content:safe center;padding:20px;gap:14px;text-align:center;max-width:none;overflow-y:auto;touch-action:pan-y}#modal h2{font-size:clamp(44px,14vw,80px)}#modal .btn{width:min(320px,82vw)}#modal .dios{width:min(210px,54vw)}#modal p{margin:0;max-width:34ch}.ptos{font:400 58px/1 var(--t);color:var(--oro)}.res{display:grid;grid-template-columns:auto auto;gap:3px 22px;text-align:left}.res b{text-align:right}.bend{background:var(--bas2);width:min(340px,86vw);padding:15px 18px;clip-path:var(--gre);text-align:left}.bend b{font:400 24px/1 var(--t);display:block;color:var(--tur)}
 </style>
-<section class="pan" id="cue" hidden><div id="cbar" aria-hidden="true"><i></i></div><button id="csal">Saltar</button><div id="cnom"></div><p id="ctx" aria-live="polite"></p><div id="cvel"></div><div id="crel"></div><div id="cfin" hidden></div></section>
+<section class="pan" id="cue" hidden><div id="cdx" aria-hidden="true"></div><div id="cbar" aria-hidden="true"><i></i></div><button id="csal">Saltar</button><div id="cnom"></div><p id="ctx" aria-live="polite"></p><div id="cvel"></div><div id="crel"></div><div id="cdat" hidden></div><div id="cfin" hidden></div></section>
 <section class="pan" id="modal" hidden></section>
 
 <style>
@@ -370,7 +370,7 @@ body{letter-spacing:.002em}h1,h2,h3{letter-spacing:.025em}
 .cam2 .ya b{background:#1c3b38;color:var(--tur)}.cam2 .li b{background:linear-gradient(180deg,#ffdf8c,#e2a62e);color:#1a1204}.cam2 .li span,.cam2 .ya span{color:#c6d0db}.cam2 .epi small{color:var(--oro)}
 /* ===== historia ===== */
 #cue{z-index:7;max-width:none;justify-content:flex-end}#cue>*{position:absolute}
-#cue::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(#05070a99,#05070a00 16%,#05070a00 58%,#05070ae0 84%,#05070a)}
+#cue.viejo::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(#05070a99,#05070a00 16%,#05070a00 58%,#05070ae0 84%,#05070a)}
 #cbar{top:14px;left:14px;right:14px;display:flex;gap:5px}#cbar i{flex:1;height:3px;background:#ffffff38;overflow:hidden}#cbar i::before{content:'';display:block;height:100%;background:#fff;transform-origin:left;transform:scaleX(var(--v,0))}
 #csal{top:26px;right:10px;min-height:44px;padding:0 12px;font:400 18px/1 var(--t);letter-spacing:.05em;color:#fff;background:none;text-shadow:0 1px 5px #000;z-index:3}
 #cnom{left:18px;top:32px;display:flex;flex-direction:column;gap:3px;text-shadow:0 2px 12px #000;transition:opacity .5s}#cnom b{font:400 40px/.95 var(--t);letter-spacing:.02em}#cnom b.lg{font-size:30px}#cnom span{font:500 14px/1 Barlow,sans-serif;letter-spacing:.03em;color:#dfe6ee}#cnom.va{opacity:0}
@@ -489,5 +489,29 @@ body{letter-spacing:.002em}h1,h2,h3{letter-spacing:.025em}
 #cielos button:not(.gr) img{bottom:auto;top:5%;height:clamp(218px,31vh,270px)}#cielos button:first-child:not(.gr){flex-grow:1.24}#cielos button:first-child:not(.gr) img{top:12%}
 @media (min-height:780px) and (orientation:portrait){.e3 .bqi{width:56px;height:56px}.e3 .bqi svg{max-width:56px;max-height:56px;width:56px;height:56px}.ar3 button{min-height:92px}.mh2 button{min-height:56px}#det:not(.subv) #dnom{top:66px}.dst>span{padding:6px 0}#det:not(.subv) #detc{max-height:56vh}}
 @media (orientation:landscape){#cielos b.lg,#cielos .gr b.lg{font-size:clamp(19px,2.75vw,30px)}}
+/* ===== historias: códice vivo ===== */
+#cue{background:#0b0d10;overflow:hidden;perspective:1400px}#cdx{inset:0;overflow:hidden}#cdx .pg{position:absolute;inset:0;transform-origin:50% 50%;backface-visibility:hidden}#cdx canvas{position:absolute;inset:0;width:100%;height:100%}
+#cbar{top:10px;left:18px;right:18px;z-index:3}#cbar i{background:color-mix(in srgb,var(--ti,#fff) 26%,#0000)}#cbar i::before{background:var(--ti,#fff)}
+#cnom{top:26px;left:20px;z-index:3;text-shadow:none;pointer-events:none}#cnom b{font-size:34px;color:var(--ti,#fff);transition:color .5s}#cnom b.lg{font-size:28px}
+#csal{top:18px;right:8px;color:var(--ti,#fff);text-shadow:none;transition:color .5s}
+#ctx{left:26px;right:26px;bottom:auto;top:calc(76px + min(61.5vh,129vw));height:calc(100vh - (76px + min(61.5vh,129vw)) - 14px);display:grid;place-content:center;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;column-gap:.27em;color:var(--ti,#fff);text-shadow:none;font:600 clamp(21px,6.5vw,30px)/1.26 Barlow,sans-serif;z-index:3}
+#cdat{inset:0;z-index:4;overflow-y:auto;display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:48px 24px 48px;color:var(--ti);touch-action:pan-y;animation:cdA .5s .25s backwards}#cdat[hidden]{display:none}@keyframes cdA{from{opacity:0;transform:translateY(12px)}}
+#cdat::before,#cdat::after{content:'';margin:auto}#cue.dat #cbar,#cue.dat #cnom{display:none}#cdat svg{display:inline-block;vertical-align:-3px}#cdat h2{margin:0 0 6px;font:400 clamp(34px,10.5vw,48px)/1 var(--t);color:var(--ti);text-align:center;text-shadow:none}#cdat h2.pq{font-size:clamp(30px,9vw,42px);line-height:1.05;margin-bottom:16px;text-wrap:balance}#cdat h3{margin:10px 0 0;font:400 22px/1.1 var(--t);letter-spacing:.03em;color:var(--ti)}#cdat p{margin:0;font:600 16.5px/1.4 Barlow,sans-serif;color:var(--ti)}
+.sim{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.sim figure{margin:0;text-align:center}.sim canvas{width:100%;max-width:120px;aspect-ratio:1}.sim figcaption{font:600 13.5px/1.2 Barlow,sans-serif;margin-top:2px}
+#cdat .btn{margin-top:14px}#cdat .btn.o{margin-top:8px;color:var(--ti);background:none;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ti) 45%,#0000)}#cdat .btn[hidden]{display:none}
+.op{min-height:58px;margin-top:10px;padding:8px 16px;font:600 19px/1.15 Barlow,sans-serif;color:var(--ti);background:color-mix(in srgb,var(--ti) 9%,#0000);box-shadow:inset 0 0 0 2px var(--ti);text-align:center}.op:active{filter:brightness(1.2)}.op.si{background:#1f8a5a;color:#fff;box-shadow:inset 0 0 0 2px #fff}.op.mal{background:#a8302a;color:#fff;box-shadow:inset 0 0 0 2px #fff}.op:disabled{opacity:1}#cre{min-height:30px;margin-top:14px!important;text-align:center;font-size:19px!important}
+/* cada cultura pasa la hoja a su modo */
+.en-abre{animation:pAb .6s ease-out}@keyframes pAb{from{opacity:0;transform:scale(1.04)}}
+.en-corre{animation:pCe 1s cubic-bezier(.65,0,.2,1)}.sa-corre{animation:pCs 1s cubic-bezier(.65,0,.2,1) forwards}@keyframes pCe{from{transform:translateX(100%)}}@keyframes pCs{to{transform:translateX(-100%)}}
+.en-rollo{animation:pRe 1s cubic-bezier(.65,0,.2,1)}.sa-rollo{animation:pRs 1s cubic-bezier(.65,0,.2,1) forwards}@keyframes pRe{from{transform:translateX(-100%)}}@keyframes pRs{to{transform:translateX(100%)}}
+.sa-pliega{transform-origin:0 50%!important;z-index:2;animation:pPs .95s cubic-bezier(.5,0,.3,1) forwards}@keyframes pPs{to{transform:rotateY(-96deg);filter:brightness(.45)}}.en-pliega{animation:pPe .95s ease-out}@keyframes pPe{from{filter:brightness(.4)}}
+.sa-hoja{transform-origin:0 50%!important;z-index:2;animation:pHs .95s cubic-bezier(.45,0,.3,1) forwards}@keyframes pHs{to{transform:rotateY(-104deg) skewY(-3deg);filter:brightness(.6)}}.en-hoja{animation:pPe .95s ease-out}
+.en-gira{transform-origin:50% 50% -60vw;animation:pGe 1s cubic-bezier(.6,0,.25,1)}.sa-gira{animation:pGs 1s cubic-bezier(.6,0,.25,1) forwards}@keyframes pGe{from{transform:translateX(96%) rotateY(58deg);filter:brightness(.4)}}@keyframes pGs{to{transform:translateX(-96%) rotateY(-58deg);filter:brightness(.4)}}
+.en-antorcha{z-index:2;animation:pAe 1s ease-out}@keyframes pAe{from{clip-path:circle(0 at 50% 40%);filter:brightness(1.9) sepia(.7)}to{clip-path:circle(120% at 50% 40%);filter:none}}
+.en-luz{z-index:2;animation:pLe 1s ease-out}@keyframes pLe{from{opacity:0;filter:brightness(2.6)}to{opacity:1;filter:none}}
+@media (orientation:landscape){#ctx{left:64%;right:28px;top:60px;height:calc(100vh - 80px);font-size:21px}#cdat{padding:40px 18vw}.sim canvas{max-width:90px}}
+.eqs:has(>.dios:nth-child(4)) .dios .pie{display:none}.eqs:has(>.dios:nth-child(4)) .dios .nm{padding-top:18px}
+.eqs:has(>.dios:nth-child(4)) .dios img{object-position:50% 44%}
+@media (orientation:landscape){#cue #cnom{top:18px}#cue #cnom b,#cue #cnom b.lg{font-size:24px}#csal{top:8px}#cdat{bottom:30px;top:30px;padding:10px 18vw}}
 </style>
-<script src="/three.js?v=9274bbce"></script><script src="/juego.js?v=44358ef8"></script></body></html>
+<script src="/three.js?v=9274bbce"></script><script src="/juego.js?v=1588c2e4"></script></body></html>
