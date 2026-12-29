@@ -4,12 +4,14 @@ Guerra de dioses. Usa Three.js r128 (licencia MIT, (c) 2010-2021 three.js author
 Guerra de dioses: de dónde salen los materiales de los gráficos
 
 Todo lo de esta lista es gratis y se puede usar en un juego que se venda.
-Este archivo debe ir también dentro de la app, porque la licencia MIT pide conservar su aviso.
 
 - Forma base del cuerpo humano: MakeHuman (makehuman-assets). Licencia CC0, dominio público.
 - Fotos de piel y rasgos de la cara: Microsoft Rocketbox Avatar Library. Licencia MIT (aviso completo abajo).
 - Luces de estudio para los retratos: pmndrs/assets. Licencia CC0, dominio público.
 - Motor 3D: three.js r128. Licencia MIT, Copyright 2010-2021 three.js authors.
+- Voz del tráiler: Kokoro-82M. Licencia Apache 2.0.
+- Letra del título: Staatliches. Licencia SIL Open Font 1.1, Copyright 2018 The Staatliches Authors.
+- Música, tambores y sonidos del tráiler: hechos para este juego, sin muestras de nadie.
 - Ropa, armaduras, armas, cabello, escenarios, efectos, cartas y texturas de tela, metal, cuero y piedra: hechos para este juego.
 
 ------------------------------------------------------------
