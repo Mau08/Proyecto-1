@@ -1,1 +1,38 @@
 Guerra de dioses. Usa Three.js r128 (licencia MIT, (c) 2010-2021 three.js authors) y las letras Staatliches y Barlow (SIL Open Font License 1.1). Los cuerpos parten de la malla y las formas de MakeHuman (CC0). Los movimientos de pelea parten de las animaciones de Mesh2Motion (CC0). Varios golpes y efectos de sonido parten de «Oculus Audio Pack 1», de Meta (licencia Creative Commons Atribución 4.0, https://creativecommons.org/licenses/by/4.0/), recortados, cambiados de tono y mezclados, y de los paquetes de Kenney (CC0). La música es original de este juego y se tocó con las muestras de VSCO 2 Community Edition y VCSL, de Versilian Studios (CC0). Las voces son sintéticas, generadas por computadora con Supertonic 3 de Supertone Inc. (modelo OpenRAIL-M, código MIT); no son la voz de ninguna persona ni de ningún actor.
+
+
+Guerra de dioses: de dónde salen los materiales de los gráficos
+
+Todo lo de esta lista es gratis y se puede usar en un juego que se venda.
+Este archivo debe ir también dentro de la app, porque la licencia MIT pide conservar su aviso.
+
+- Forma base del cuerpo humano: MakeHuman (makehuman-assets). Licencia CC0, dominio público.
+- Fotos de piel y rasgos de la cara: Microsoft Rocketbox Avatar Library. Licencia MIT (aviso completo abajo).
+- Luces de estudio para los retratos: pmndrs/assets. Licencia CC0, dominio público.
+- Motor 3D: three.js r128. Licencia MIT, Copyright 2010-2021 three.js authors.
+- Ropa, armaduras, armas, cabello, escenarios, efectos, cartas y texturas de tela, metal, cuero y piedra: hechos para este juego.
+
+------------------------------------------------------------
+Microsoft Rocketbox Avatar Library
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
