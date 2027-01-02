@@ -872,4 +872,761 @@ window.PLATICAS_TXT = String.raw`
 % I could really use=me caería muy bien | a break=un descanso | to take care of=cuidar de | to make room for=hacer espacio para
 ! I could really use a break. I promise I'll take care of myself and go to bed early at least twice.
 & Eat while it's hot. And thanks for telling me the truth and not just saying "I'm fine". That's what friends are for.
+
+== mudanza | Moving day | Amigos, cajas y un sofá que no cabe | series | Marcus | us-m | mudanza
+: Un amigo se muda y te pidió ayuda. El sofá no pasa por la puerta y hay que ponerse de acuerdo.
+> You're a lifesaver, thanks for coming! Before we touch the sofa, what's the worst thing about moving, in your opinion?
+~ Moving to a new house: what is the worst part?
+@ For me it's the boxes that say "stuff". I wrote that. On nine boxes.
+? pack,packing,boxes,box : Packing takes forever! How would you organize it, room by room or all at once?
+? heavy,carry,furniture,sofa,bed : My back agrees with you. What's the heaviest thing you've ever carried?
+? goodbye,leave,leaving,memories,sad,change : Oh, that's the real one. What would you miss the most about your home?
+* You're right, and nobody warns you about it.
++ The worst part is… | I can't stand… | It takes forever to…
+% to move out=mudarse, irse de una casa | to pack=empacar | furniture=muebles | heavy=pesado
+! The worst part is packing. It takes forever, and you always find things you thought were lost.
+> Okay, the sofa doesn't fit through the door. You're in charge now. What should we do?
+~ The sofa is too big for the door. Give me instructions.
+@ My plan was to push harder. My plans are usually like that.
+? turn,tilt,side,up,lift,vertical : Got it! Tell me step by step, and I'll follow you. What's first?
+? legs,take off,remove,apart,screw : Smart! What do we need for that?
+? window,balcony,rope : The window? I love how you think. How do we do it without killing anybody?
+? sell,leave,new,buy : After three floors of stairs? Convince me. What would you buy instead?
+* Brilliant. I knew there was a reason I called you.
++ First, let's… | Try to… | Be careful with…
+% to lift=levantar | to turn around=voltear, dar la vuelta | to fit=caber | careful=cuidado
+! First, let's take off the legs. Then we lift it, turn it on its side, and go very slowly. Be careful with the wall!
+> Break time! I'll pay for the pizza. Friends was always about people who show up for each other. When did a friend really show up for you?
+~ When did a friend help you a lot? Tell me the story.
+@ Right now, honestly. You could be home on a Saturday.
+? hospital,sick,bad,sad,cried,breakup : They stayed when it was hard. What did they do or say that helped?
+? money,work,job,school,exam : That's a real friend. How did you thank them?
+? move,moving,house,car,trip,airport : Ha, so you've done this before! What went wrong that day?
+* That's the kind of thing you never forget.
++ I remember when… | They didn't have to, but… | It meant a lot because…
+% to show up=aparecer, estar ahí | to count on=contar con | a favor=un favor | to owe=deber
+! I remember when I was sick and my friend showed up with soup and movies. They didn't have to, but I can always count on them.
+> Look what was in this box: photos from ten years ago. What were you like back then?
+~ How were you ten years ago?
+@ I had a terrible haircut and a lot of confidence.
+? shy,quiet,nervous,serious : I wouldn't have guessed. What changed?
+? crazy,funny,party,happy,fun : I want to meet that version of you! What did you use to do on weekends?
+? hair,clothes,style,fashion : We all have those photos. What would you never wear again?
+? same,similar,the same : Really? What hasn't changed at all?
+* I think that person would be proud of you.
++ I used to be… | Back then, I… | Now I'm more…
+% I used to=yo antes… (solía) | back then=en ese entonces | a haircut=un corte de pelo | to grow up=crecer, madurar
+! I used to be really shy. Back then, I never spoke in class. Now I'm more confident, except when I speak on the phone.
+> Last box! If you could take only three things from your home, apart from people and pets, what would they be?
+~ You can take only three things from your house. Which three?
+@ My coffee maker, my grandfather's watch, and, sadly, this sofa.
+? photos,photo,pictures,album : Photos, of course. Which one is your favorite?
+? phone,laptop,computer : Practical! And what's something that isn't worth any money but matters to you?
+? book,books,letter,letters : I'm not surprised. Which one would you save first?
+* Good choices. You can learn a lot about a person from that question.
++ I'd definitely take… | I couldn't leave without… | It isn't worth much, but…
+% priceless=invaluable | to mean a lot=significar mucho | to leave behind=dejar atrás | a drawer=un cajón
+! I'd take my photos, my favorite book and a ring from my grandmother. It isn't worth much, but it means a lot to me.
+& That was the last box! Officially, you can ask me for anything now. Except moving again.
+
+== brunch | Brunch and rumors | Gossip Girl: lo que dijo, lo que dijeron | series | Blaine | us-m | brunch
+: Terraza, jugo de naranja y un malentendido enorme. Blaine necesita saber exactamente quién dijo qué.
+> Thank God you're here. Everyone is saying that I told Sloane's secret, and I didn't. What did you hear?
+~ People say I told a secret. What did they tell you?
+@ I heard four versions, and in one of them I was wearing a hat.
+? she said,he said,they said,told me,heard,somebody : Who told you that? I need names, or at least initials.
+? nothing,no,don't know : Nothing? You're the only person in this city. Be honest, would you tell me?
+? true,you did,believe : Wait, do you think it's true? What makes you believe it?
+* This is exactly how it starts. One person, then ten.
++ Somebody told me that… | I heard that you… | She said that she…
+% a rumor=un rumor | to spread=difundirse | supposedly=supuestamente | to blame=culpar
+! Somebody told me that you were talking to Sloane's sister at the party. Supposedly, you told her everything.
+> Okay, here's what really happened. Sloane told me, her phone was on speaker, and the whole elevator heard. Whose fault is it?
+~ Sloane said her secret on the phone. Everybody in the elevator heard. Who is guilty?
+@ I blame the elevator. It was very slow.
+? sloane,her fault,she : Thank you! How would you tell her that, without starting a war?
+? you,yours,your fault : Ouch. What should I have done?
+? nobody,both,accident,no one : That's very diplomatic. So how do we fix it?
+* I should hire you as my lawyer.
++ To be fair, … | It wasn't your fault, but… | You should have…
+% fault=culpa | to be fair=siendo justos | on purpose=a propósito | you should have=debiste haber
+! To be fair, it wasn't your fault. But you should have called her right away, before the rumor spread.
+> I want to apologize anyway, even if it wasn't on purpose. Pretend you're Sloane. What would you need to hear?
+~ I want to say sorry. What are good words?
+@ I wrote "sorry for the inconvenience". Like a broken escalator.
+? sorry,apologize,apology : Simple and direct. Do I explain, or is explaining just making excuses?
+? honest,truth,explain : The truth, okay. What if she doesn't believe me?
+? time,space,wait : So I wait. How long is long enough?
+* That's so much better than what I wrote.
++ I'd need to hear that… | Don't say…, say… | I'd appreciate it if…
+% to apologize=pedir perdón | an excuse=un pretexto | to make up for=compensar | sincere=sincero
+! I'd need to hear that you understand why it hurt. Don't make excuses. Just apologize and ask how you can make up for it.
+> In shows like Gossip Girl, secrets always come out. In real life, is there a secret you should never keep?
+~ Is there a type of secret that is bad to keep?
+@ If someone's in danger, I'd talk. I'd lose the friendship and keep the friend.
+? danger,hurt,health,safe,safety,help : I agree. How would you explain that to your friend?
+? cheating,cheat,boyfriend,girlfriend,partner : The famous dilemma! Would you tell your friend, or stay out of it?
+? no,never,always keep : Wow, you're a vault. Has keeping a secret ever been hard for you?
+* That's wiser than anything on television.
++ If somebody was in danger, I'd… | It's not my secret to tell, but… | I'd rather… than…
+% to come out=salir a la luz | to stay out of it=no meterse | a dilemma=un dilema | loyalty=lealtad
+! I'd keep most secrets, because they're not mine to tell. But if somebody was in danger, I'd rather lose the friendship than stay quiet.
+> The food's here! Change of subject: describe your dream brunch, and who's sitting at the table.
+~ What food is on your perfect table? Who is with you?
+@ French toast, no phones, and nobody whose last name is on a building.
+? pancakes,waffles,eggs,toast,chilaquiles,fruit,coffee : Delicious. Sweet or salty first? This matters.
+? family,mom,sister,friends,boyfriend,partner : And what would all of you talk about?
+? alone,nobody,myself,book : A table for one. I respect that so much.
+* I'd cancel three meetings to be at that table.
++ There'd be… | I'd invite… | We'd sit outside and…
+% delicious=delicioso | to be in season=estar de temporada | to sit outside=sentarse afuera | a toast=un brindis, un pan tostado
+! There'd be pancakes, fruit and very strong coffee. I'd invite my best friends, and we'd sit outside and talk until it got dark.
+& I just sent the message, in your words. Three dots. She's typing. Order dessert, I can't watch.
+
+== festival | The town festival | Gilmore Girls: un pueblo con demasiadas ideas | series | Dot | us-f | festival
+: El pueblo prepara su festival de invierno y Dot está a cargo de todo. Necesita opiniones, y rápido.
+> You! You have a sensible face. We need a theme for the winter festival, and the mayor wants "history of cheese". What would you suggest?
+~ We need a topic for the town party. What is your idea?
+@ I suggested "lights". Simple, pretty, and it doesn't smell.
+? music,dance,songs,concert : Music! Live, or does my cousin bring his speakers again?
+? food,chocolate,coffee,bread,taco,tacos : Food brings everyone. What would your stand sell?
+? book,books,movie,movies,poems,love : Oh, that's charming. How do people dress up for it?
+? cheese : Not you too! Okay, sell me the cheese. Why would anybody come?
+* I'm writing it down. The mayor will say it was his idea.
++ How about…? | We could… | What if everybody…?
+% a theme=un tema | a stand=un puesto | to suggest=sugerir | charming=encantador
+! How about a night of books and hot chocolate? We could put lights in the trees, and everybody could dress up as a character.
+> Now, the people. Every small town has characters. Describe someone from your neighborhood, and don't be polite.
+~ Describe a funny or strange person who lives near you.
+@ Mr. Finch walks his cat on a leash and gives it parking advice.
+? old,lady,man,woman,neighbor,grandmother : I can see them! What do they always say?
+? dog,cat,music,noise,loud,party : Every street has one. Have you ever complained?
+? store,shop,tacos,market,sells : The person who sells things knows everything. What do they know about you?
+* I'd put that person in my play. I'm also writing a play.
++ There's this man who… | She's the kind of person who… | Everybody knows…
+% a neighborhood=una colonia, un barrio | to complain=quejarse | friendly=amigable | nosy=metiche
+! There's this lady who knows everybody's business. She's nosy but very friendly, and she always gives me fruit.
+> Problem: it's snowing, the band is stuck on the road, and two hundred people are coming. What do we do?
+~ The music band can't come. Many people are coming. What is the solution?
+@ I was going to hide in the bakery until Monday.
+? call,another,find,replace : Who would you call at the last minute?
+? sing,karaoke,play,ourselves,people : The people are the show! Would you go on stage?
+? cancel,wait,inside,indoors,move : Move it inside? Where would you put two hundred people?
+* Calm in a crisis! You should run this town.
++ Don't panic, we can… | The first thing is to… | Worst case, we…
+% stuck=atorado | at the last minute=a última hora | to figure something out=encontrar la manera | worst case=en el peor de los casos
+! Don't panic, we'll figure something out. We can move it inside and do karaoke. Worst case, we play music from my phone.
+> You talk so well under pressure! Speaking of talking, the Gilmore Girls do it at the speed of light. Who in your life talks like that?
+~ Who do you know that talks very, very fast?
+@ Me. My husband says I breathe on Sundays.
+? mom,mother,sister,aunt,grandmother,family : It runs in families! What does she talk about the most?
+? me,myself,i do : In Spanish too? What slows you down in English?
+? friend,boss,coworker,teacher : How do you keep up?
+* Fast talkers have big hearts. I have no evidence, but I believe it.
++ My… talks so fast that… | When she's excited, she… | I can hardly…
+% to keep up=seguir el ritmo | to slow down=ir más despacio | hardly=apenas | to interrupt=interrumpir
+! My aunt talks so fast that I can hardly keep up. When she's excited, she doesn't breathe, and nobody can interrupt her.
+> It's starting! Before I give you a very silly hat, what's one thing that makes a place feel like home?
+~ When does a place feel like your home?
+@ Somebody saves you a seat. That's it. That's the whole secret.
+? people,family,friends,neighbors,someone : People, always. Who was the first to make you feel that way?
+? food,smell,coffee,kitchen : A smell! Which smell takes you home right now?
+? time,years,memories : It does take time. What's your oldest memory of home?
+* You've just written my opening speech.
++ A place feels like home when… | For me, home is… | It took me a while to…
+% to belong=pertenecer | to feel at home=sentirse en casa | it took me a while=me tomó tiempo | a speech=un discurso
+! A place feels like home when people know your name and how you take your coffee. It took me a while to feel that here.
+& Here's your hat. No, you can't refuse, it's tradition. Look at those lights! We did that.
+
+== carta | The letter in the book | Una carta de amor sin nombre | libros | Mr. Alder | gb-m | escritorio
+: En un libro usado apareció una carta de amor de 1952, sin firma. El señor Alder quiere descifrarla contigo.
+> You won't believe what fell out of this novel. A love letter, from 1952, never sent. Would you read it, or would you close it?
+~ I found an old love letter. It is private. Do you read it?
+@ I lasted four seconds. I'm a bookseller, not a saint.
+? read,yes,of course,curious,curiosity : I hoped you'd say that. What do you want to know first?
+? no,close,private,respect : You're better than me. What should I do with it, then?
+* Seventy years is a long time to wait for a reader, I told myself.
++ I'd read it, because… | It feels wrong to… | I'm too curious to…
+% curious=curioso | private=privado | to fall out of=caerse de | never sent=nunca enviada
+! I'd read it, because I'm too curious. It feels a bit wrong, but maybe the person wanted somebody to find it.
+> It says: "I waited at the station until the last train." There's no name on it. What might have happened?
+~ The person waited at the station. The other person didn't come. Why?
+@ I think they came, and stood on the wrong platform. I need to believe that.
+? late,wrong,platform,accident,train : A mistake! And if they'd had a mobile phone?
+? afraid,fear,scared,family,married,parents : So love wasn't the problem. What were they afraid of?
+? love,didn't,another,someone else : That's a sad theory. Why write the letter, then?
+? war,sick,died,death : Ah, something stronger than both of them. Would the writer have known?
+* You think like a novelist.
++ Maybe they… | They might have… | I bet that…
+% might have=pudo haber, quizá | a platform=un andén | to miss a train=perder un tren | a mistake=un error
+! Maybe they missed the train, or they might have been scared of their family. I bet the writer never knew why.
+> People wrote differently then. What can a letter do that a message on your phone can't?
+~ How is a letter different from a text message?
+@ You can't delete it. I think that makes people braver.
+? time,slow,wait,think : Yes, the waiting was part of it. Do you think we've lost that?
+? touch,paper,smell,hand,keep,handwriting : The handwriting! What does yours say about you?
+? feelings,personal,romantic,special : More personal, yes. Who deserves a letter from you?
+* I keep all of mine in a biscuit tin. The biscuits left long ago.
++ A letter shows that… | You can keep it… | With a message, you…
+% handwriting=letra, caligrafía | to delete=borrar | effort=esfuerzo | meaningful=significativo
+! A letter shows effort. You can keep it, and you can recognize the handwriting. With a message, you just scroll and forget.
+> Here's my favorite line: "You make ordinary days feel like news." What would you say to someone to describe what they do to your days?
+~ Say something beautiful to a person you love. How do they change your day?
+@ My wife once said I was "like a lamp someone forgot to turn off". I'm fairly sure it was nice.
+? happy,light,better,calm,peace,smile,laugh : That's lovely, and it isn't borrowed from anybody. Have you told them?
+? like,sun,home,coffee,music,rain : A comparison! Poets do exactly that. Why did you choose that image?
+* Write that on paper. I'll sell you the envelope for nothing.
++ You make my days… | Being with you feels like… | When you're around, …
+% ordinary=común, cotidiano | to brighten=alegrar, iluminar | to compare=comparar | it feels like=se siente como
+! Being with you feels like coming home after a long day. You make the boring things fun, even doing the dishes.
+> One decision left. Do we look for the writer's family, keep it in the shop, or put it back inside the book?
+~ What do we do with the letter? Find the family, keep it, or leave it in the book?
+@ I change my mind every hour. That's why I asked you.
+? family,find,look for,search : Brave. What would you say when they open the door?
+? back,book,inside,leave : So the next reader finds it. What would you add on a little note?
+? keep,frame,shop,museum : In the window, perhaps. What would the sign say?
+* Then that's what we'll do. Thank you for deciding with me.
++ I think we should… | It belongs to… | If it were mine, I'd want…
+% to belong to=pertenecer a | to look for=buscar | to frame=enmarcar | a sign=un letrero
+! I think we should look for the family, because it belongs to them. If it were mine, I'd want somebody to know that story.
+& It's nearly closing time. Take the novel with you. And do check page ninety, I may have left a note of my own.
+
+== emma | The matchmaker | Emma: querer arreglar la vida amorosa de todos | libros | Miss Pomfrey | gb-f | jardin
+: En un jardín inglés, la señorita Pomfrey presume de juntar parejas. Casi siempre le sale mal, como a la Emma de Jane Austen.
+> There you are! I've introduced three couples this year, and two are still speaking. Would you let a friend choose someone for you?
+~ Can a friend find a boyfriend or girlfriend for you? Is it a good idea?
+@ Nobody has ever dared to try with me. They say I'd send corrections.
+? yes,maybe,sure,friends know,trust : Brave! What would you tell that friend to look for?
+? no,never,myself,own : Very wise. What could go wrong?
+? app,apps,online,internet : An app! So a machine is the matchmaker. Does it choose well?
+* I'll pretend that I'm not offended.
++ I'd let them try if… | My friends know that I… | It could get awkward if…
+% a matchmaker=casamentera | to introduce=presentar | taste=gustos | a blind date=una cita a ciegas
+! I'd let them try, because my friends know my taste. But a blind date could get really awkward if we have nothing in common.
+> Emma is clever and kind, and she's wrong about everybody. Why is it so easy to see other people's problems and not our own?
+~ We see problems of other people. We don't see our problems. Why?
+@ My own problems stand too close. I need spectacles for them.
+? distance,outside,easy,emotions,feelings,emotional : Distance, yes. Who tells you the truth when you can't see it?
+? pride,ego,proud,admit : Ah, pride. What's hard for you to admit?
+? fear,afraid,scared,change : It's frightening to look, isn't it? What helps?
+* I shall think about that, and probably apply it to my neighbour.
++ It's easier because… | When it's about me, I… | From the outside, you…
+% from the outside=desde afuera | to admit=admitir | clever=listo, inteligente | to give advice=dar consejos
+! From the outside, you see everything clearly. When it's about me, I have too many feelings, and I don't want to admit I'm wrong.
+> I need your help with a real case. My cousin likes a man who never answers her letters for a week. What would you advise?
+~ My cousin likes a man. He answers her messages after a week. What is your advice?
+@ I told her to send a pigeon. She didn't laugh.
+? forget,leave,move on,no,doesn't like : Direct! How do you say that to someone without breaking her heart?
+? talk,ask,tell,honest : A plain question, good. What words would you use?
+? busy,wait,patient,work : You're generous. How long would you wait, yourself?
+* I'll tell her tomorrow, in a softer voice than yours.
++ If I were her, I'd… | She deserves… | She should ask him…
+% to deserve=merecer | to move on=seguir adelante | mixed signals=señales confusas | interested=interesado
+! If I were her, I'd ask him directly. He's giving her mixed signals, and she deserves someone who's interested.
+> In the book, love is right in front of Emma for years, and she doesn't notice. Do you think that happens?
+~ A person loves a friend and doesn't know it. Is this possible in real life?
+@ I noticed mine on a Tuesday, over a boiled egg. It was very inconvenient.
+? yes,friend,friends,happens,possible : How would you know? What changes?
+? no,impossible,you know,feel : So you'd feel it at once! What does it feel like?
+? me,happened,my boyfriend,my partner,we : It happened to you! Who noticed first?
+* That's the whole charm of the book, if you ask me.
++ I think it happens when… | One day you realize that… | You take them for granted until…
+% to realize=darse cuenta | to take for granted=dar por hecho | all along=todo este tiempo | to notice=notar
+! I think it happens a lot. You take a friend for granted, and one day you realize that they were the one all along.
+> Last question, and be honest. Describe a good couple to me, without using the words love, happy, or perfect.
+~ What does a good couple do? Don't say love, happy or perfect.
+@ They can be bored together and still not leave the room.
+? laugh,laughing,talk,talking,listen : They talk and they laugh. What do they do when they disagree?
+? respect,trust,honest,support,team : Solid foundations. How can you see that from across a garden?
+? space,free,independent,own : Each with their own life, yes. And what do they share?
+* You found better words than the easy ones. That's a skill.
++ They… even when… | You can tell because… | They know how to…
+% you can tell=se nota | to support=apoyar | to disagree=no estar de acuerdo | on the same page=en la misma sintonía
+! They support each other even when they disagree. You can tell because they still laugh at each other's terrible jokes.
+& The sun is going, and so is my cake. If you ever need an introduction, you know where my garden is.
+
+== dedicatoria | Words for someone | Escribir una dedicatoria que suene a ti | libros | Noor | us-f | dedica
+: Noor te ayuda a escribir una tarjeta para alguien que quieres. Nada de frases de tienda: palabras tuyas.
+> I have paper, two pens and time. Who are we writing to tonight, and what's the occasion?
+~ Who is the card for? Why are you writing it?
+@ I'm writing to my brother. There's no occasion. Those are the best ones.
+? boyfriend,partner,girlfriend,husband,love : I like this already. How long have you been together?
+? mom,mother,dad,father,grandmother,family,sister,brother : Family cards are hard, because they know you. What do you never say to them?
+? friend,friends : Friends deserve more cards. What are you thanking them for?
+? birthday,anniversary,wedding,christmas : Okay, a real occasion! What did you write last year?
+* Good. Keep that person in your mind while we talk.
++ It's for… | It's their… | I want to tell them that…
+% an occasion=una ocasión | an anniversary=un aniversario | to thank=agradecer | a card=una tarjeta
+! It's for my best friend. It's not her birthday or anything, I just want to thank her for a difficult year.
+> Forget big words. Tell me one tiny thing this person does that nobody else does.
+~ What small, special thing does this person do?
+@ My brother cuts fruit when he doesn't know what to say. That's how he says sorry.
+? laugh,smile,face,eyes,hands,voice : I can almost see it. When does it happen?
+? sends,messages,calls,songs,photos : That's attention. What was the last one?
+? cooks,coffee,food,makes,brings : Food again! It's a language. What does it mean when they do that?
+* That's your first line. You had it all along.
++ They always… | Every time I…, they… | Nobody else…
+% tiny=diminuto | attention=atención | gesture=gesto | every time=cada vez
+! Every time I'm nervous, he sends me a photo of a dog with a hat. It's a tiny gesture, but nobody else does it.
+> Now a comparison. This person is like… what? Not a star or a flower. Something from a normal day.
+~ This person is like what object? Choose a normal thing.
+@ My brother is like an umbrella in a bag. You forget it's there, until it rains.
+? coffee,tea,bread,soup : Warm and daily. What happens when you don't have it?
+? light,lamp,candle,window,sun : Light, but a small one. Where is it in the room?
+? song,music,radio : A song! Slow or fast?
+? blanket,sweater,bed,pillow,home,jacket : Soft and safe. When do you need it the most?
+* Nobody has ever said that about them before. That's the point.
++ You're like… because… | Being with you is like… | You remind me of…
+% like=como | a comparison=una comparación | warm=cálido | to remind of=recordar a
+! You're like the first coffee in the morning. Nothing makes sense before you, and after you, the day is possible.
+> Every good card has one brave sentence. What's something true that you're a bit embarrassed to say?
+~ Say one true thing that is difficult to say.
+@ I wrote: I was proud of you before you did anything.
+? love,miss,need,sorry,proud,afraid : That's it. That's the brave one. Why is it hard to say out loud?
+? don't know,can't,embarrassed,difficult : Then start with "I never told you that…" and finish it. What comes?
+* Leave it exactly like that. Don't make it prettier.
++ I never told you that… | The truth is… | I don't say it enough, but…
+% embarrassed=apenado | out loud=en voz alta | I don't say it enough=no lo digo lo suficiente | honest=sincero
+! I don't say it enough, but you make me braver. I never told you that I almost gave up, and your message stopped me.
+> Let's finish it. Say the whole card out loud, from the first line to the last, as if they were here.
+~ Now say the complete card. Three or four sentences.
+@ I'm not reading you mine. My brother gets it first.
+? because,you,thank,love,always,when : How did it feel to say it like that?
+* I think you should give it tonight. Cards don't get better in a drawer.
++ Dear… | I just wanted to tell you… | With all my…
+% to begin with=para empezar | a draft=un borrador | to sign=firmar | yours=tuyo (al firmar)
+! Dear friend, every time I'm nervous you make me laugh. You're like an umbrella in my bag. I don't say it enough, but I'm lucky to have you.
+& Fold it once, not twice. And sign it with the name only they use for you. Good night, poet.
+
+== adaptacion | Book or movie? | Cuando tu libro favorito llega al cine | cine | Imogen | gb-f | pantalla
+: Imogen prepara una función especial: libros románticos hechos película. Quiere pelear un poco contigo sobre eso.
+> Tonight we settle it. When you love a book, do you run to see the film, or do you avoid it?
+~ You love a book. There is a movie. Do you want to see it?
+@ I run, I complain for two hours, and I buy the poster.
+? run,see,watch,yes,excited,curious : And do you read the book first, always?
+? avoid,no,afraid,ruin,disappointed,imagination : I understand. What could they ruin, exactly?
+* Either way, we'll need biscuits.
++ I always… because… | I'm afraid they'll… | It depends on who…
+% an adaptation=una adaptación | to ruin=arruinar | to avoid=evitar | faithful=fiel
+! I'm curious, so I always watch it, but I'm afraid they'll ruin it. In my head, the characters already have a face.
+> Let's use an example. Pride and Prejudice has been filmed many times, and people fight over which one is right. What makes an adaptation good?
+~ When is a movie of a book good? What does it need?
+@ I don't need every scene. I need to feel what I felt on page one.
+? faithful,same,exactly,respect : Faithful to the words, or to the feeling?
+? actors,actor,actress,cast,chemistry : Casting! Who would you choose for your favorite character?
+? feeling,emotion,atmosphere,music,spirit : Yes! How can music do the work of a paragraph?
+? change,different,new,modern : So change is allowed. What should never be changed?
+* That's a better definition than the one in my textbook.
++ A good adaptation… | It doesn't have to…, but… | What matters is…
+% the cast=el elenco | atmosphere=atmósfera | to capture=capturar | to leave out=dejar fuera
+! What matters is the atmosphere. It doesn't have to include everything, but it has to capture how the characters feel.
+> In a book we hear what people think. In a film we can't. How would you show that someone is in love, without any words?
+~ You are the director. The person is in love. They don't speak. What do we see?
+@ I'd film the cup she doesn't drink because he's talking.
+? look,looks,eyes,face,smile,smiles : A look! How long does it last?
+? hands,hand,touch,close : Hands! Audiences go mad for hands. Where are they?
+? music,rain,light,camera,slow : Lovely. What's happening in the background?
+* I'd applaud that scene, and I never applaud.
++ We'd see… | The camera would… | He'd… and she'd pretend…
+% to pretend=fingir | a glance=una mirada rápida | in the background=al fondo | silence=silencio
+! We'd see her laughing with friends, and he's in the background, smiling because she's smiling. Then she looks, and he pretends to read.
+> They always cut something. Which scene or character from a book would you fight for?
+~ Which part of a book must be in the movie?
+@ The boring walks. Nobody films them, and that's where people fall in love.
+? letter,letters,confession,proposal : The confession! Why does it need its time?
+? friend,sister,mother,secondary,best friend : The side characters make the world. What do they add?
+? ending,end,last : Oh, if they change the ending, I leave. Has that happened to you?
+* I'll write to the producers. They know my name by now.
++ They can't cut… | I'd fight for… | Without that scene, …
+% to cut=cortar | side characters=personajes secundarios | essential=esencial | the ending=el final
+! They can't cut the best friend. Without her, the main character looks perfect and boring, and we don't understand her choices.
+> Last one. Choose a love story that hasn't been filmed, real or imagined. Pitch it to me in thirty seconds.
+~ Invent or choose a love story. Tell it to me like a movie.
+@ Two people share a taxi every rainy day, and neither of them asks for the other's name.
+? met,meet,meets,they,two,girl,woman,man : I'm listening. What keeps them apart?
+? my,parents,grandparents,i,we : A true story! What's the moment that we'd all remember?
+? end,finally,never : Hmm, and how do people leave the cinema, crying or dancing?
+* I'd buy two tickets. One for me, one for my coat.
++ It's about two people who… | They can't be together because… | In the last scene…
+% to keep apart=mantener separados | a ticket=un boleto | true story=historia real | to pitch=presentar una idea
+! It's about my grandparents. They wrote letters for three years before they met. In the last scene, she recognizes him by his handwriting.
+& The lights are going down. Sit next to me, and please talk. I invited you for that.
+
+== comentarios | Good news, hard news | Dar y recibir comentarios en el trabajo | trabajo | Ines | gb-f | sala
+: Ines es tu compañera y hoy practican algo difícil: decir lo bueno y lo que hay que mejorar, sin herir a nadie.
+> I hate giving feedback, so let's practise. Start with the nice part. Tell me about someone at work who did something well.
+~ A person at work did a good job. What did they do?
+@ Our receptionist learned everyone's coffee order. I nearly cried.
+? helped,help,team,finished,project,report : And did anybody tell them?
+? always,organized,patient,kind,funny : That's who they are. Can you give me one moment when you saw it?
+? me,i did,myself : You! Good. Say it again, louder. What did you do exactly?
+* Specific and warm. That's already better than "good job".
++ They did a great job with… | I really appreciated how… | Thanks to them, …
+% to appreciate=valorar, agradecer | specific=específico | thanks to=gracias a | a great job=un gran trabajo
+! Lucia did a great job with the interviews. I really appreciated how calm she was, and thanks to her, we finished early.
+> Now the hard one. I've been late with my reports three times. Tell me. I can take it.
+~ My reports are late. Talk to me about this problem. Be kind.
+@ Last time someone told me by email, with a sad face. I still think about it.
+? late,reports,report,time : I hear you. What effect did it have on you?
+? help,need,happened,why,everything okay : Thank you for asking first. It's the numbers, they take me ages. What do you suggest?
+? don't worry,fine,okay,no problem : That's kind, but now I won't change. Try again, what do you need from me?
+* That was clear, and I still like you. Well done.
++ I've noticed that… | When the report is late, I… | Could we find a way to…?
+% I've noticed=he notado | to affect=afectar | a solution=una solución | on time=a tiempo
+! I've noticed that the last three reports were late. When that happens, I can't finish my part. Could we find a way to fix it together?
+> Your turn to receive. Here it comes: your ideas are great, but in meetings you go quiet. How does that feel?
+~ I say: you have good ideas, but you don't speak in meetings. What do you answer?
+@ Somebody told me that once. I said "thank you" and then I didn't sleep.
+? true,right,agree,know : It takes courage to agree. What makes you go quiet?
+? nervous,shy,afraid,english,words,mistakes : What if you had your first sentence ready? What would it be?
+? hurt,bad,unfair,sad,angry : That's fair. How could I have said it better?
+* You listened without defending yourself. That's rare.
++ That's fair. I… | I go quiet when… | Next time, I'll…
+% to go quiet=quedarse callado | fair=justo | to defend oneself=defenderse | to speak up=alzar la voz, opinar
+! That's fair. I go quiet when everyone talks fast, because I'm looking for the words. Next time, I'll write my idea down first.
+> Good. What's the difference between being honest and being rude?
+~ Honest and rude are different. How?
+@ I think it's whether you stay in the room afterwards.
+? tone,way,words,how : The tone, yes. Can you say "this is bad" in a kinder way?
+? intention,help,hurt,respect : Intention matters. And if you hurt someone by accident?
+? private,public,front,alone : In private, always! Has someone ever corrected you in front of others?
+* I want that on a mug.
++ The difference is… | You can say the same thing, but… | It's rude when…
+% the tone=el tono | rude=grosero | in private=en privado | to hurt someone's feelings=herir a alguien
+! The difference is the tone and the intention. You can say the same thing in private, calmly, and it helps. In public, it's just rude.
+> Last thing. What's the best piece of feedback anyone has ever given you?
+~ Someone told you something important about you or your work. What was it?
+@ "You explain things well when you stop apologising." I've been trying since 2019.
+? boss,teacher,professor,coworker : And how did it change what you do?
+? mom,mother,friend,boyfriend,partner,sister : People who love us see us clearly. Did you believe it at the time?
+? never,don't know,nothing : Then here's one from me: you find good words when you don't rush. Will you keep it?
+* Keep that one close on bad days.
++ Someone once told me that… | At first I didn't…, but… | It stayed with me because…
+% once=una vez | to stay with someone=quedarse grabado | confidence=seguridad | to believe=creer
+! A teacher once told me that I ask good questions. At first I didn't believe it, but it stayed with me, and now I ask more.
+& That was braver than most real meetings. Same time next month? I'll have my reports ready.
+
+== explicar | Explain it to me | Enseñarle tu trabajo a alguien nuevo | trabajo | Tomas | us-m | escritorio2
+: Tomas empezó hoy y no entiende nada. Te toca explicarle paso a paso, con palabras sencillas.
+> Hi, I'm Tomas, it's my first day. Could you explain what you do in the morning, step by step? Pretend I'm seven.
+~ What do you do first at work? And then? Explain it slowly.
+@ My morning so far: I got lost twice and I said hello to a mirror.
+? first,then,after,next : Got it. And what happens if I do it in the wrong order?
+? emails,email,messages,check,calendar : How do you decide which ones to answer first?
+? coffee,breakfast : Coffee first, understood. And after the coffee?
+* Okay, I'm writing it with little drawings.
++ First of all, you… | Once that's done, … | Finally, …
+% first of all=antes que nada | once that's done=ya que esté eso | finally=por último | to check=revisar
+! First of all, I check my messages and my calendar. Once that's done, I answer the urgent ones. Finally, I make a list for the day.
+> What's that thing on your desk, the one you use all the time? I don't know the name of anything here.
+~ Choose an object on your desk. What is it for?
+@ I called the stapler "the paper crocodile" in front of the director.
+? use,used for,write,cut,stick,keep,put : Oh, so that's what it's for! What does it look like, so I can find mine?
+? laptop,computer,screen,phone,keyboard : And what do you do when it stops working?
+? notebook,pen,sticky,paper,calendar,planner : Paper! What do you write there that isn't on the computer?
+* You explained it without the name, and I understood. That's magic.
++ It's the thing you use to… | It looks like… | We keep it…
+% a stapler=una engrapadora | a screen=una pantalla | a notebook=una libreta | it's used for=sirve para
+! It's the thing you use to keep papers together. It looks like a small metal crocodile, and we keep it in the top drawer.
+> I'm scared of making mistakes. Did you make one when you started? How did you fix it?
+~ Did you make a mistake at work? What did you do?
+@ I've already deleted something. I don't know what. Nobody has screamed yet.
+? email,sent,wrong person,message : To the wrong person? What did it say?
+? told,boss,apologized,sorry,asked : You told the truth right away. How did they react?
+? forgot,late,lost,deleted : That sounds like me. What do you do now so it doesn't happen again?
+* I feel so much better. Thank you for telling me.
++ When I started, I once… | I realized that… | So I told… and…
+% a mistake=un error | to fix=arreglar | to realize=darse cuenta | the wrong person=la persona equivocada
+! When I started, I once sent an email to the wrong person. I realized it right away, so I told my boss and we laughed about it.
+> Who should I talk to for help? Describe the people, because I'm terrible with names.
+~ Who can help me here? How do they look? How are they?
+@ So far I know "tall man", "other tall man" and you.
+? hair,tall,glasses,short,wears,beard : Perfect, now I can find them. And what are they like as a person?
+? nice,kind,funny,serious,quiet,friendly : Good to know. What's the best way to start a conversation with them?
+? me,ask me,you can : I hoped you'd say that. When is a good time to bother you?
+* My map of this office is finally getting people on it.
++ She's the one with… | He looks serious, but… | If you have a problem with…, ask…
+% she's the one with=es la que tiene | curly hair=pelo chino, rizado | easygoing=tranquilo, relajado | approachable=accesible
+! Talk to Ana, she's the one with curly hair and green glasses. She looks serious, but she's really easygoing and she knows everything.
+> Last question of my first day: what do you wish somebody had told you at the beginning?
+~ What do you know now that you didn't know on your first day?
+@ I wish somebody had told me that the glass door is, in fact, a door.
+? ask,questions,help : I'll ask, then. What's a question you were afraid to ask?
+? calm,relax,patient,time,slow : Be patient, okay. When did it start to feel easy for you?
+? lunch,people,friends,coffee : People first. Where do you usually have lunch?
+* I'll tell that to the next new person. That's how it works, right?
++ I wish I'd known that… | Nobody tells you, but… | You don't have to…
+% I wish I'd known=ojalá hubiera sabido | at the beginning=al principio | to get used to=acostumbrarse a | to take it easy=tomárselo con calma
+! I wish I'd known that it's normal to feel lost. Nobody tells you, but it takes about three months to get used to everything.
+& You've just done my training in ten minutes. If you need the paper crocodile, you know where I sit.
+
+== junta | Speaking up | Opinar, interrumpir y disentir con calma | trabajo | Ms. Reed | us-f | junta
+: Junta de equipo. La señora Reed quiere escuchar a todos, y tú traes una idea. Hay que entrar a la conversación.
+> Good morning, everyone. We have to choose: fewer meetings, or shorter ones. I'd like to hear from you first. What do you think?
+~ Is it better to have fewer meetings or short meetings? Why?
+@ Personally? I'd like both, and a window that opens.
+? fewer,less : Fewer. And how would we share information without them?
+? shorter,short,minutes : Shorter. What would you cut to save time?
+? both,neither,depends : Interesting. What does it depend on?
+* Thank you for going first. That helps the others.
++ In my opinion, … | I'd go for… because… | From my point of view, …
+% from my point of view=desde mi punto de vista | I'd go for=yo me iría por | fewer=menos (cosas que se cuentan) | to share=compartir
+! From my point of view, fewer is better. Most of our meetings could be a message, and we'd have more time to focus.
+> Someone just said that young people don't want to work hard. You disagree. How do you say it, politely?
+~ A person says: young people are lazy. You don't agree. What do you say?
+@ I once said "with respect" and then there was no respect in it at all.
+? disagree,don't agree,not sure,see it differently : Nicely put. What's your evidence, or your own experience?
+? young,generation,different,balance,work hard : So it's a different way of working. Can you give an example?
+? wrong,stupid,not true : Strong start! How would you soften that?
+* Firm and polite. That's a hard combination.
++ I see your point, but… | I'm not sure I agree, because… | I'd put it differently: …
+% I see your point=entiendo tu punto | to see it differently=verlo de otra forma | politely=con educación | lazy=flojo
+! I see your point, but I'm not sure I agree. I think we work hard, we just don't want to answer emails at midnight.
+> Two people are talking at the same time, and your idea is getting lost. Jump in. What do you say?
+~ You want to speak. Other people are talking. How do you start?
+@ I raise my pen. After fifteen years, they know what the pen means.
+? sorry,excuse me,interrupt,can i,could i,may i : Yes, please, go ahead. What did you want to add?
+? add,point,quick,something : We're listening. What's the point, in one sentence?
+? wait,nothing,quiet,hand : If you wait, nobody will ask. Try one sentence now. What is it?
+* See? The room made space for you.
++ Sorry to interrupt, but… | Can I add something? | Just a quick point: …
+% to interrupt=interrumpir | to add=agregar | a quick point=un punto rápido | to jump in=entrar a la conversación
+! Sorry to interrupt, but can I add something? Just a quick point: we haven't asked the people who use it every day.
+> Good. Now sell us one idea to make this a better place to work. You have thirty seconds.
+~ What is your idea for a better office? Explain why.
+@ I suggested a nap room in 2016. I'm still waiting for the budget.
+? home,remote,flexible,hours,schedule : Flexibility. What's the risk, and how would you solve it?
+? food,coffee,lunch,plants,music,space : Small things matter. How much would it cost, more or less?
+? training,learn,courses,english : Learning! How would we measure if it works?
+? health,stress,breaks,rest,exercise : Well-being. How would you convince a boss who only looks at numbers?
+* I'd vote for that. Put it in writing and send it to me.
++ I'd like to propose… | It would help us to… | It wouldn't cost much, and…
+% to propose=proponer | to measure=medir | a benefit=un beneficio | in the long run=a la larga
+! I'd like to propose one afternoon a week without meetings. It wouldn't cost anything, and in the long run we'd be less stressed.
+> Let's close. Can you summarize what we decided, for the person who was asleep? I won't say who.
+~ What did we decide today? Tell me the important points.
+@ I can't do it myself. I was the one who was asleep.
+? decided,agreed,we,will,going to : Clear. And who does what, by when?
+? idea,ideas,meetings,fewer,shorter : Good summary. What's still open?
+* Perfect. That's the most useful minute of the whole meeting.
++ To sum up, … | We agreed that… | The next step is…
+% to sum up=en resumen | to agree=acordar, estar de acuerdo | the next step=el siguiente paso | pending=pendiente
+! To sum up, we agreed to have fewer meetings. The next step is to choose which ones to cancel, and we'll talk again on Friday.
+& Thank you. I noticed that you spoke five times today. The room was better because of it.
+
+== mercado | At the market | Comprar, cocinar y pedir bien las cosas | vida | Rosa | us-f | mercado
+: Puesto de frutas y verduras. Rosa vende, recomienda y quiere saber qué vas a cocinar.
+> Good morning! Everything's fresh today. What are you looking for, and what are you going to make with it?
+~ What do you want to buy? What will you cook?
+@ I'm making soup. I'm always making soup.
+? soup,salad,pasta,sauce,tacos,chicken,rice,stew : Yum! What else goes in it?
+? fruit,apples,mango,strawberries,bananas,smoothie : For eating like that, or for a dessert?
+? don't know,not sure,nothing : My favorite kind of customer! Are you in the mood for something light or something warm?
+* Good plan. Take the ones in front, they arrived an hour ago.
++ I'm looking for… | I need some… | I'm going to make…
+% fresh=fresco | a vegetable=una verdura | ripe=maduro (fruta) | a recipe=una receta
+! I'm looking for some ripe tomatoes and an onion. I'm going to make pasta with a homemade sauce.
+> How much do you need? And tell me, how do you know when an avocado is ready? People always ask me.
+~ How many do you want? How do you choose a good avocado?
+@ I press it near the top, very gently. If it says thank you, it's ready.
+? soft,press,touch,squeeze,hard : Exactly! And if it's still too hard, what do you do?
+? kilo,half,two,three,four,couple,dozen : Done. Anything else with that?
+? color,dark,green,black : The color helps, but it lies sometimes. Who taught you to choose?
+* You could work here. I start at four in the morning, though.
++ I'd like half a… | A couple of… | It should be…, but not too…
+% half a kilo=medio kilo | a couple of=un par de | to squeeze=apretar | rotten=podrido
+! I'd like a couple of avocados, please. They should be soft, but not too soft, because I need them for tonight.
+> I need a new recipe, I'm tired of mine. Tell me how to make something you love, step by step.
+~ Teach me a recipe. First…, then…
+@ Mine is: boil water, panic, add salt.
+? chop,cut,fry,boil,mix,add,heat : Slowly, slowly! How long does that take?
+? oven,bake,cake,cookies : I'm afraid of ovens. How do you know it's done?
+? mom,mother,grandmother,grandma : A family recipe! What's the trick that nobody writes down?
+* I'm making that tonight. If it goes wrong, I'll say it was your idea.
++ First, you chop… | Then you add… | Let it… for… minutes
+% to chop=picar | to boil=hervir | to fry=freír | to stir=revolver
+! First, you chop the onion and fry it. Then you add the tomatoes and a little salt, and you stir it for about fifteen minutes.
+> Is there any food you couldn't stand as a child and now you love? It happens to everybody.
+~ A food you hated when you were little. Now you like it. Which one?
+@ Mushrooms. I said they tasted like rain. Now I love them, and they do.
+? vegetables,broccoli,onion,mushrooms,spinach,tomato : And what changed your mind?
+? still,hate,never,no : Still no? Describe the taste to me. Why is it so terrible?
+? coffee,fish,cheese,chili,spicy,olives : That's a grown-up taste! When did you try it again?
+* Our tongues grow up too, I suppose.
++ I couldn't stand… | It tasted like… | Now I can't live without…
+% bitter=amargo | sour=agrio | salty=salado | a taste=un sabor
+! I couldn't stand mushrooms, because they felt strange in my mouth. Now I put them in everything. They taste a bit like earth.
+> That's everything. Will you carry it, or do you need a bag? And who's the lucky person having dinner with you?
+~ Do you need a bag? Who will eat with you?
+@ My dog has dinner with me. He's a very polite critic.
+? boyfriend,partner,family,friends,mom,sister : Tell them Rosa says hello. What will you talk about over dinner?
+? alone,myself,me,nobody : Cooking for yourself is a kind of love letter. What music will you play?
+? bag,own,carry : You brought your own, well done. Shall I put the eggs on top?
+* Lovely. Come back and tell me how it turned out.
++ I brought my own… | I'm cooking for… | Could you put…?
+% change=cambio (dinero) | to turn out=quedar, resultar | to carry=cargar | groceries=las compras, el súper
+! I brought my own bag, thanks. I'm cooking for my family tonight. Could you put the eggs on top, so they don't break?
+& Here's your change, and a lime as a gift. Don't thank me, thank the soup.
+
+== farmacia | I don't feel well | Explicar qué te duele y desde cuándo | vida | Doctor Lee | us-f | consultorio
+: Consulta tranquila. La doctora Lee quiere que describas qué sientes. Es práctica de inglés, no un consejo médico.
+> Come in, have a seat. You look a little pale. What seems to be the problem today?
+~ Hello. What is wrong? How do you feel?
+@ Me? I need coffee. But today is about you.
+? headache,head,migraine : A headache. Is it here in front, or all over?
+? stomach,stomachache,sick,nausea : Your stomach, I see. Did you eat anything unusual?
+? throat,cough,cold,fever,flu,nose : That's going around. When did it start?
+? tired,sleep,stress,stressed : Tired. How have you been sleeping?
+? back,neck,leg,knee,foot,shoulder : Show me where. Does it hurt when you move?
+* I see. Thank you for explaining it so clearly.
++ I've had a… since… | My… hurts | I feel…
+% a headache=dolor de cabeza | a sore throat=dolor de garganta | a fever=fiebre | dizzy=mareado
+! I've had a sore throat since Monday, and my head hurts. I feel a bit dizzy when I stand up.
+> How long have you been feeling like this, and is it getting better or worse?
+~ When did it start? Is it better or worse now?
+@ In my experience, it always gets worse right before the weekend.
+? days,since,week,yesterday,monday,hours : Okay. And what makes it worse, during the day?
+? worse,night,morning : Worse at night, or in the morning?
+? better,improving : Good sign. What helped?
+* That's useful. Time tells us a lot.
++ It started… ago | I've been… for… days | It gets worse when…
+% to get worse=empeorar | to get better=mejorar | it started … ago=empezó hace | since=desde
+! It started three days ago. I've been coughing at night, and it gets worse when I lie down.
+> Are you taking anything for it, or allergic to anything? You can invent the answer, this is practice.
+~ Do you take medicine? Are you allergic to something? You can invent it.
+@ I always ask twice, because people forget.
+? allergic,allergy : Noted. What happens when you take it or eat it?
+? pill,pills,medicine,tea,aspirin : And did that help at all?
+? nothing,no,none : Nothing at all. Is that because you don't like medicine?
+* Good. That's an important sentence to know in any language.
++ I'm allergic to… | I'm not taking anything | I took… but…
+% allergic to=alérgico a | a pill=una pastilla | a prescription=una receta médica | side effects=efectos secundarios
+! I'm not taking anything right now. I'm allergic to some pills, so I always ask before I take something.
+> Tell me about your week. Sometimes the body says things before we do.
+~ How was your week? Did you have a lot of stress?
+@ Mine told me to buy better shoes. I listened after two years.
+? work,busy,stress,stressed,pressure : When was your last real day off?
+? sleep,tired,late,night : What keeps you awake, your thoughts or your phone?
+? fine,normal,good,okay : Good. So it's probably just one of those weeks. What would help you rest?
+* You answered that very honestly. It helps.
++ I've been under a lot of… | I haven't been sleeping… | I think I need…
+% under pressure=bajo presión | a day off=un día libre | to rest=descansar | thoughts=pensamientos
+! I've been under a lot of pressure. I haven't been sleeping well, because my thoughts don't stop. I think I need a day off.
+> We're almost done. In your own words, what are you going to do when you get home?
+~ What will you do at home to feel better?
+@ If I were you, I'd say "sleep", and then actually do it.
+? sleep,rest,bed,nap : Yes! And who'll take care of everything else?
+? water,tea,soup,eat : Good. What's the food that makes you feel better when you're sick?
+? work,finish,homework : Hmm. Try that sentence again, with the word "rest" in it. What will you really do?
+* That sounds like a plan. And a real person should look at anything that worries you, not an app.
++ I'm going to… | I'll try to… | If it doesn't get better, I'll…
+% to take care of yourself=cuidarte | an appointment=una cita (médica) | to recover=recuperarse | to stay in bed=quedarse en cama
+! I'm going to drink tea and stay in bed. If it doesn't get better in two days, I'll make an appointment.
+& Take care of yourself. You described everything very well, and that's half of any visit to the doctor.
+
+== cambio | Can we reschedule? | Llamar, cambiar una cita y resolver un problema | vida | Amy | us-f | llamada2
+: Hablar por teléfono en inglés asusta más. Amy, de un restaurante, contesta y tú tienes que cambiar tu reservación.
+> Good afternoon, Blue Door Restaurant, this is Amy speaking. How can I help you?
+~ Hello, this is the restaurant. What do you need?
+@ I'm good, thank you for asking! Nobody asks.
+? change,reservation,reschedule,move,booking : Of course. What name is it under, and what day was it?
+? table,book,reserve,tonight,dinner : I'd love to help. For how many people, and at what time?
+? cancel : Oh no, we'll miss you. Would you rather move it to another day?
+* Sure, let me open the book. It's an actual book, so give me a second.
++ Hi, I'm calling about… | I have a reservation for… | I'd like to change…
+% I'm calling about=llamo por | a reservation=una reservación | to reschedule=reprogramar, cambiar de fecha | under the name=a nombre de
+! Hi, I'm calling about a reservation for Friday, under the name Lopez. I'd like to change it to Saturday, if possible.
+> I'm afraid Saturday at eight is full. I've got six thirty or nine fifteen. What works for you?
+~ Saturday at 8 is not possible. 6:30 or 9:15? Choose one.
+@ I'd take nine fifteen. The kitchen is calmer, and so am I.
+? six,thirty,early,earlier : Six thirty, lovely. Would you like to sit inside or outside?
+? nine,fifteen,late,later : Nine fifteen it is. Is it a special occasion?
+? neither,no,other,sunday,another : Let me check Sunday. Would lunch be okay?
+* Perfect, I'm writing it down.
++ … works for me | Is there anything… later? | That's a bit too…, but…
+% full=lleno | it works for me=me queda bien | available=disponible | earlier=más temprano
+! Nine fifteen is a bit late, but it works for me. Is there anything available outside?
+> Sorry, the line is terrible and the blender is on. Could you repeat that? And could you spell your last name?
+~ I can't hear you. Say it again, please. How do you write your last name?
+@ My own last name has four consonants in a row. I feel your pain.
+? b,c,d,e,g,l,m,n,o,r,s,t,z : Got it, thank you. And a phone number, just invent one for practice?
+? said,repeat,saturday,table,people : Ah, now I hear you. And your last name, letter by letter?
+* Thank you for your patience. The blender has stopped. Peace at last.
++ Sure, I said… | It's spelled… | Can you hear me now?
+% to spell=deletrear | the line=la línea | to repeat=repetir | letter by letter=letra por letra
+! Sure, I said nine fifteen for four people. My last name is Lopez. It's spelled L, O, P, E, Z. Can you hear me now?
+> One more thing. Does anyone in your group have allergies, or is there anything we should know?
+~ Is somebody allergic? Do you need something special?
+@ I have to ask. Last week someone brought a parrot.
+? allergic,allergy,nuts,seafood,milk,gluten,vegetarian,vegan : Thanks for telling me. Would you like me to suggest a few dishes?
+? birthday,anniversary,surprise,celebrate : Exciting! Should we bring something out with a candle?
+? no,nothing,none : Easy! Then is there anything you'd like near the window?
+* Noted, with a star next to it.
++ One of my friends is… | It's my…'s birthday, so… | Could we have…?
+% seafood=mariscos | nuts=nueces | a dish=un platillo | quiet=tranquilo, silencioso
+! One of my friends is allergic to nuts. And it's my sister's birthday, so could we have a quiet table, please?
+> All set. Before I let you go, could you confirm everything for me, so I don't get in trouble?
+~ Repeat the information: day, time, number of people.
+@ My boss says I once gave a table to a ghost.
+? saturday,sunday,friday,four,nine,six,people,table : That matches my book exactly. Is there a number where we can reach you?
+* Perfect. You made that very easy for me.
++ So, that's… | Just to confirm, … | Thank you so much for…
+% just to confirm=solo para confirmar | all set=todo listo | to reach someone=localizar a alguien | to look forward to=tener ganas de
+! Just to confirm, that's Saturday at nine fifteen, a quiet table for four, and no nuts. Thank you so much for your help!
+& Wonderful. We'll see you on Saturday. And you have a very good phone voice, by the way!
+
+== ropa | Does this suit me? | Ropa, estilo y opiniones honestas | vida | Zoe | us-f | tienda
+: Zoe te lleva de compras y da opiniones sin filtro. Hay que describir colores, tallas y cómo te sientes.
+> Rule number one: we don't buy anything we need to explain. So, how would you describe your style?
+~ What type of clothes do you like to wear?
+@ Mine is "late, but on purpose".
+? comfortable,casual,simple,jeans,basic : Comfortable is underrated. What's the one thing in your closet that you wear too much?
+? elegant,classic,formal,dress,dresses : Classic! Who taught you to dress like that?
+? romantic,flowers,vintage,colors,cute : I love that. Is there a movie or a series you'd steal the clothes from?
+? don't know,no style,depends : Everybody has one. What are you wearing right now?
+* I can see it. Don't change it, just feed it.
++ I'd say my style is… | I feel most like myself in… | I usually wear…
+% comfortable=cómodo | a closet=un clóset | to wear=llevar puesto, usar | an outfit=un conjunto, un atuendo
+! I'd say my style is simple and a bit romantic. I feel most like myself in a loose dress and white sneakers.
+> I'm coming out of the fitting room. Yellow trousers, purple jacket. Be honest. Do they suit me?
+~ I'm wearing yellow pants and a purple jacket. Is it nice? Tell me the truth.
+@ I look like an expensive banana, don't I?
+? no,terrible,banana,awful,ugly,too much : Brutal! Now say it again like a friend would.
+? yes,love,great,beautiful,amazing : You're being kind. What would you change, though?
+? jacket,trousers,pants,color,colors : So one of them stays. Which one, and with what?
+* Honest and useful. Everyone should shop with you.
++ The… looks great, but… | I'm not sure about… | What if you tried…?
+% to suit=quedar bien, favorecer | trousers=pantalones | to match=combinar | loud=llamativo
+! The jacket looks great on you, but I'm not sure about the trousers. They don't match. What if you tried black ones?
+> Your turn. You're in there, and it doesn't fit. Tell me through the curtain. What's wrong with it?
+~ The clothes are not your size. What is the problem? Too big? Too small?
+@ I've been stuck in a dress before. They had to call someone.
+? tight,small,short : Too tight. Shall I get a bigger size, or a different cut?
+? big,loose,long,large : Too big, then. Could we fix it, or is it hopeless?
+? zipper,button,stuck,broken : Don't move! Is it stuck going up or coming down?
+* Stay there, I'm bringing you another one.
++ It's too… around the… | I need a bigger… | The zipper is…
+% tight=apretado | loose=flojo, holgado | a size=una talla | a zipper=un cierre
+! It's too tight around the shoulders, and the sleeves are too long. Could you bring me a bigger size?
+> Look at this coat. It's gorgeous, and it costs half my rent. Talk me out of it, or talk me into it.
+~ The coat is beautiful and very expensive. Should I buy it?
+@ I've already named it. That's a bad sign.
+? no,expensive,rent,money,don't,save : You're right. What would I regret more, buying it or leaving it?
+? yes,buy,worth,life,years,quality : Dangerous friend! How many times would I have to wear it?
+? sale,wait,later,think : Wait for the sale! And if someone else takes it?
+* Okay. I'm putting it back. Slowly. Don't look at me.
++ It's gorgeous, but… | Think about… | If you wait, …
+% on sale=en rebaja | to afford=poder pagar | worth it=que vale la pena | gorgeous=hermoso
+! It's gorgeous, but you can't afford it this month. If you wait, it might be on sale in January, and you'll love it even more.
+> Last thing. Is there a piece of clothing with a story in your closet? Something you'd never throw away?
+~ Do you have old clothes that are important to you? Why?
+@ A scarf from a girl who stopped being my friend. It's still a good scarf.
+? dress,sweater,jacket,shirt,hoodie,shoes : What happened the last time you wore it?
+? mom,mother,grandmother,boyfriend,friend,gift : So it isn't about the clothes at all. What does it remind you of?
+? no,nothing,don't : Then maybe you haven't bought it yet. What would it look like?
+* See? That's style. A thing with a story.
++ I have a… that… | I got it when… | It doesn't fit anymore, but…
+% a scarf=una bufanda | to throw away=tirar a la basura | a sweater=un suéter | not anymore=ya no
+! I have an old sweater that was my mother's. It doesn't fit anymore, but it smells like home, so I'd never throw it away.
+& We bought nothing, and it was perfect. Next time, I'm wearing the banana outfit just for you.
 `;

@@ -10,6 +10,7 @@ const thirds=Object.keys(V).map(third).join('|');
 const BE={i:'am',he:'is',she:'is',it:'is',you:'are',we:'are',they:'are'}, was=s=>/^(i|he|she|it)$/i.test(s)?'was':'were';
 const num='\\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|many|a few|several|some';
 const adj='happy|sad|tired|funny|interesting|boring|beautiful|difficult|easy|hard|important|good|bad|great|nice|amazing|romantic|perfect|strange|weird|expensive|cheap|cold|hot|possible|impossible|better|worse|true|fun|scary|different|normal|special|cute|smart|kind|crazy';
+const ing=v=>v==='get'?'getting':/[^aeiou]e$/.test(v)?v.slice(0,-1)+'ing':v+'ing';
 const R=[
 // edad, estados
 [`\\b(i|you|we|they) (?:have|has) (\\d+|eighteen|nineteen|twenty(?:[- ]\\w+)?|thirty(?:[- ]\\w+)?) years(?: old)?(?! (?:of|working|in|with|living|studying|together|here|doing))\\b`,(m,a,n)=>`${a} ${BE[a.toLowerCase()]} ${n} years old`,'La edad va con "to be", no con "have".'],
@@ -26,13 +27,13 @@ const R=[
 [`\\bi(?: am|'m| was| feel| felt) (?:very |so |really )?exciting\\b`,m=>m.replace('exciting','excited'),'Tú estás "excited"; lo que pasa es "exciting".'],
 [`\\bi(?: am|'m| was| feel| felt) (?:very |so |really )?(?:relaxing|confusing|surprising|frustrating)\\b`,m=>m.replace(/ing$/,'ed').replace('confuseed','confused'),'Para lo que tú sientes se usa la forma "-ed".'],
 // concordancia
-[`\\b(people|children|my parents|my friends|they|we) (?:is)\\b`,(m,a)=>`${a} are`,'Es plural: va con "are".'],
+[`(?<!(?:one|none|each|some) of )\\b(people|children|my parents|my friends|they|we) (?:is)\\b`,(m,a)=>`${a} are`,'Es plural: va con "are".'],
 [`\\b(people|children|my parents|my friends|they|we|you) was\\b`,(m,a)=>`${a} were`,'En plural y con "you" va "were".'],
 [`\\bpeople (has|does|goes|says|thinks|likes|wants|needs|loves|knows|makes)\\b`,(m,v)=>`people ${unthird(v)}`,'"People" es plural: el verbo va sin "s".'],
 [`\\beverybody (are|have)\\b|\\beveryone (are|have)\\b`,m=>m.replace('are','is').replace('have','has'),'"Everybody" se trata como singular.'],
 [`\\b(he|she) (don't|do not)\\b`,"$1 doesn't",'Con he y she: "doesn\'t".'],
 [`\\bit (don't|do not)\\b`,"it doesn't",'Con it: "doesn\'t".'],
-[`\\b(he|she) (have)\\b(?! (?:been|a go))`,'$1 has','Con he y she: "has".'],
+[`(?<!(?:did|does|would|could|should|will|can|must|might|may) )\\b(he|she) (have)\\b(?! (?:been|a go))`,'$1 has','Con he y she: "has".'],
 [`(?<!(?:did|does|can|could|will|would|should|must|might|may|let|make|made|see|saw|hear|help|watch|if|that|and|when|to|like|before|than) )\\b(he|she) (want|like|love|need|work|live|think|say|know|talk|feel|look|make|take|go|play|speak|help|eat|read|cook|cry|call)\\b(?! (?:to be)\\b)`,(m,a,v)=>`${a} ${third(v)}`,'Con he y she, el verbo en presente lleva "s".'],
 [`\\bmy (boyfriend|girlfriend|mom|mother|dad|father|sister|brother|boss|best friend|friend|partner|cat|dog|husband|wife|grandmother) (want|like|love|need|work|live|think|say|know|talk|feel|have|make|speak|help|eat|cook|call)\\b`,(m,a,v)=>`my ${a} ${third(v)}`,'Es una sola persona: el verbo en presente lleva "s".'],
 [`\\b(doesn't|does not|don't|do not|didn't|did not|can't|cannot|couldn't|won't|wouldn't|shouldn't) (${thirds})\\b`,(m,a,v)=>`${a} ${unthird(v)}`,'Después del auxiliar, el verbo va en su forma simple.'],
@@ -83,7 +84,7 @@ const R=[
 [`\\b(want|need|like|love|hope|decided|going|have|has|had) (?:for )to (${irr})\\b`,(m,a,v)=>`${a} to ${PAST[v]}`,'Después de "to", el verbo va en su forma simple.'],
 [`\\bto (${irr})\\b(?= (?:a|the|my|to|with|it|him|her|there|home))`,(m,v)=>/left|found|felt|read/.test(v)?m:`to ${PAST[v]}`,'Después de "to", el verbo va en su forma simple.'],
 [`\\bfor to\\b`,'to','Para decir "para…" basta con "to".'],
-[`\\bfor (learn|practice|see|know|have|make|help|speak|relax|improve|buy|talk|eat|cook|watch|study)\\b(?! about)`,'to $1','"Para" + verbo es "to" + verbo.'],
+[`\\bfor (?!(?:help|practice|talk)\\s*(?:[.,?!]|$))(learn|practice|see|know|have|make|help|speak|relax|improve|buy|talk|eat|cook|watch|study)\\b(?! about)`,'to $1','"Para" + verbo es "to" + verbo.'],
 [`\\b(enjoy|enjoyed|avoid|finish|finished|stop|stopped|keep|don't mind|can't stand) to (\\w+)\\b`,(m,a,v)=>/^stop/.test(a)?m:`${a} ${/[^aeiou]e$/.test(v)?v.slice(0,-1):v}${/^(run|get|sit|swim|shop|stop|plan)$/.test(v)?v.slice(-1):''}ing`,'Después de este verbo va "-ing".'],
 [`\\b(look(?:ing)? forward) to (see|meet|go|work|visit|travel|hear|spend|be)\\b`,(m,a,v)=>`${a} to ${v==='be'?'be':v}ing`,'"Look forward to" va con "-ing".'],
 [`\\bmore (better|worse|easier|harder|bigger|smaller|happier|funnier|older|younger|cheaper|nicer|faster|prettier)\\b`,(m,a)=>/better|worse/.test(a)?`much ${a}`:a,'Ya es comparativo: no lleva "more".'],
@@ -97,13 +98,33 @@ const R=[
 [`\\ban advice\\b`,'some advice','"Advice" no se cuenta: "some advice" o "a piece of advice".'],
 [`\\b(peoples)\\b`,'people','"People" ya es plural.'],
 [`\\b(childs|childrens)\\b(?!')`,'children','El plural de child es "children".'],
-[`\\b(a|an|my|the) (\\w+) (beautiful|blue|red|green|black|white|funny|romantic|interesting|boring|old|new|big|small|sad|happy)\\b(?= (?:and|because|with|that|in|but)|[.,]|$)`,(m,a,n,j)=>/^(movie|film|book|dress|house|dog|cat|story|song|series|day|person|place|party|girl|boy|man|woman|city|job|friend|ending|car|character|dinner|poem)$/.test(n)?`${a==='an'||a==='a'?(/^[aeiou]/.test(j)?'an':'a'):a} ${j} ${n}`:m,'El adjetivo va antes del sustantivo.'],
+[`(?<!(?:makes?|made|find|found|think|keeps?) )\\b(a|an|my|the) (\\w+) (beautiful|blue|red|green|black|white|funny|romantic|interesting|boring|old|new|big|small|sad|happy)\\b(?= (?:and|because|with|that|in|but)|[.,]|$)`,(m,a,n,j)=>/^(movie|film|book|dress|house|dog|cat|story|song|series|day|person|place|party|girl|boy|man|woman|city|job|friend|ending|car|character|dinner|poem)$/.test(n)?`${a==='an'||a==='a'?(/^[aeiou]/.test(j)?'an':'a'):a} ${j} ${n}`:m,'El adjetivo va antes del sustantivo.'],
 [`\\bactually i (?:live|work|study)\\b`,m=>m.replace('actually','currently'),'"Actualmente" es "currently"; "actually" es "en realidad".'],
 [`\\bi have (\\w+) (years|months) (working|living|studying|learning|dating)( here| there| in \\w+| with \\w+| together)?\\b`,(m,n,u,v,x)=>`I've been ${v}${x||''} for ${n} ${u}`,'"Llevo … años" es "I\'ve been … for … years".'],
 [`\\bhow (?:do|can) (?:you|i) call (?:it|this|that)\\b`,m=>/you/.test(m)?'what do you call it':'what is it called','Para nombres se pregunta con "what".'],
 [`\\bwhat means (\\w+)\\b`,'what does $1 mean','La pregunta lleva "does": "what does … mean?".'],
 [`\\bhow is called\\b`,'what is it called','Para nombres: "what is it called?".'],
 [`\\bi (?:was )?born in\\b(?<!was born in)`,'I was born in','Nacer va con "was": "I was born".'],
+// vida diaria y trabajo
+[`\\bi(?:'m| am) used to (wake|work|speak|live|eat|sleep|drive|cook|get|talk|study|walk|wait)\\b`,(m,v)=>m.slice(0,m.length-v.length)+ing(v),'"Estoy acostumbrada a…" lleva "-ing" después de "used to".'],
+[`\\bin the weekends?\\b`,m=>/s$/.test(m)?'on weekends':'on the weekend','El fin de semana va con "on".'],
+[`\\bon the (morning|afternoon|evening)\\b(?! (?:of|news|show|before|after|shift|train|flight|bus))`,'in the $1','Las partes del día van con "in the".'],
+[`\\bin (monday|tuesday|wednesday|thursday|friday|saturday|sunday)s?\\b(?!')`,(m,d)=>'on '+d[0].toUpperCase()+d.slice(1)+(/s$/.test(m)?'s':''),'Los días de la semana van con "on".'],
+[`\\b(discuss|discussed|discussing) about\\b`,'$1','"Discuss" va directo, sin "about".'],
+[`\\b(didn't|doesn't|don't|never|will|won't|to|can't) (answer|call) to (me|him|her|you|them|us)\\b`,'$1 $2 $3','Con "call" y "answer", la persona va directo, sin "to".'],
+[`\\bi (called|call) to (my|him|her|them)\\b`,'I $1 $2','"Llamar a alguien" es "call someone", sin "to".'],
+[`\\b(have|had|has) (headache|stomachache|toothache|fever|sore throat)\\b(?! (?:medicine|pills?|dreams?))`,'$1 a $2','En inglés lleva "a": "a headache".'],
+[`\\b(?:it )?hurts? me (?:the|my) (head|throat|back|stomach|neck|leg|foot|arm|knee)\\b`,'my $1 hurts','"Me duele la cabeza" es "my head hurts".'],
+[`\\b(go|going|went|goes) to (shopping|dancing|swimming|running|camping|hiking)\\b`,'$1 $2','Con estas actividades no va "to": "go shopping".'],
+[`\\b(go|going|went|get|got|getting|come|came|coming|arrive|arrived) to home\\b`,'$1 home','"Home" va sin "to": "go home".'],
+[`\\b(make|made|making) (a photo|photos|a picture|pictures|a selfie)\\b(?! (?:album|frame|book))`,(m,a,b)=>({make:'take',made:'took',making:'taking'})[a]+' '+b,'Las fotos se toman con "take".'],
+[`\\b(?:the )?same (?:that|of|than) (me|you|him|her|my|always)\\b`,(m,a)=>`the same as ${a}`,'"Igual que" es "the same as".'],
+[`\\bprefer (?!to )((?:\\w+ ){1,3})than\\b`,'prefer $1to','"Preferir esto a aquello" es "prefer this to that".'],
+[`\\b(search|searching|searched) (a job|an apartment|a dress|my keys|my phone|a present|a gift)\\b(?! for)`,(m,a,b)=>({search:'look',searching:'looking',searched:'looked'})[a]+' for '+b,'"Buscar algo" es "look for".'],
+[`\\bi lost (the|my) (bus|train|flight|plane|class)\\b`,'I missed $1 $2','El camión o el vuelo se pierden con "miss".'],
+[`\\bthe (house|car|birthday|name|job|family|dog|cat|phone|room|party|wedding|apartment) of my (mother|mom|father|dad|sister|brother|friend|best friend|boyfriend|girlfriend|boss|grandmother|cousin|aunt|uncle|partner)\\b`,"my $2's $1",'En inglés, lo que es de alguien va con "\'s".'],
+[`\\bit costs? me (?:a lot of )?work to\\b`,"it's hard for me to",'"Me cuesta trabajo" es "it\'s hard for me".'],
+[`\\bgave (?:me )?(?:account|count) (?:of |that )`,'realized ','"Darse cuenta" es "realize".'],
 ].map(([p,f,w])=>[new RegExp(p,'gi'),f,w]);
 window.corrige=function(txt){
   let s=' '+txt.replace(/[’`]/g,"'").replace(/\s+/g,' ').trim(); s=s.slice(1); const out=[];

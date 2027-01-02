@@ -143,6 +143,79 @@ window.LECTURAS_TXT = String.raw`
 > Tell me about a day that felt like "the birthday of your life".
 ~ What was one of the happiest days of your life?
 
+== viejita | When You Are Old | W. B. Yeats, 1893 | escritorio
+/ When you are old and grey and full of sleep,
+/ And nodding by the fire, take down this book,
+/ And slowly read, and dream of the soft look
+/ Your eyes had once, and of their shadows deep;
+//
+/ How many loved your moments of glad grace,
+/ And loved your beauty with love false or true,
+/ But one man loved the pilgrim soul in you,
+/ And loved the sorrows of your changing face;
+//
+/ And bending down beside the glowing bars,
+/ Murmur, a little sadly, how Love fled
+/ And paced upon the mountains overhead
+/ And hid his face amid a crowd of stars.
+= Cuando seas viejita, lee este libro y acuérdate: muchos quisieron tu belleza, pero uno quiso tu alma viajera y también tus tristezas.
+% to nod=cabecear | a pilgrim=un peregrino | sorrows=penas | to glow=brillar (brasas) | to murmur=murmurar | to flee, fled=huir | to pace=caminar de un lado a otro | amid=entre
+> What do you hope someone will love about you when you're old?
+~ You are very old. What does your partner love about you?
+
+== mirada | The Look | Sara Teasdale, 1915 | paramo
+/ Strephon kissed me in the spring,
+/ Robin in the fall,
+/ But Colin only looked at me
+/ And never kissed at all.
+//
+/ Strephon's kiss was lost in jest,
+/ Robin's lost in play,
+/ But the kiss in Colin's eyes
+/ Haunts me night and day.
+= Dos la besaron y ya ni se acuerda. El que solo la miró es el que no se le quita de la cabeza.
+% in jest=en broma | to haunt=perseguir, no salir de la mente | fall=otoño
+> Can a look say more than words? Tell me about a moment when it did.
+~ Is a look stronger than a kiss? Why?
+
+== rosa | A Red, Red Rose (dos primeras estrofas) | Robert Burns, 1794 | jardin
+/ O my Luve's like a red, red rose,
+/ That's newly sprung in June;
+/ O my Luve's like the melodie
+/ That's sweetly play'd in tune.
+//
+/ As fair art thou, my bonie lass,
+/ So deep in luve am I;
+/ And I will luve thee still, my Dear,
+/ Till a' the seas gang dry.
+= Su amor es como una rosa recién abierta y una melodía bien tocada, y va a durar hasta que se sequen los mares. Está escrito en escocés: "luve" es "love" y "gang" es "go".
+% luve=love, amor | bonie=bonita | a lass=una muchacha | fair=bella | thee, thou=tú | till a' the seas gang dry=hasta que se sequen todos los mares | in tune=afinado
+> Burns compares love to a rose and a song. What would you compare it to?
+~ Love is like… what? Choose one thing.
+
+== constante | Let me not to the marriage of true minds (Sonnet 116) | William Shakespeare, 1609 | salon
+/ Let me not to the marriage of true minds
+/ Admit impediments. Love is not love
+/ Which alters when it alteration finds
+/ Or bends with the remover to remove.
+//
+/ O, no, it is an ever-fixed mark
+/ That looks on tempests and is never shaken;
+/ It is the star to every wandering bark,
+/ Whose worth's unknown, although his height be taken.
+//
+/ Love's not Time's fool, though rosy lips and cheeks
+/ Within his bending sickle's compass come;
+/ Love alters not with his brief hours and weeks,
+/ But bears it out even to the edge of doom.
+//
+/ If this be error, and upon me proved,
+/ I never writ, nor no man ever loved.
+= El amor de verdad no cambia cuando todo cambia. Es una estrella fija que guía a los barcos, y ni el tiempo puede con él.
+% an impediment=un impedimento | to alter=cambiar | to bend=doblarse | a tempest=una tormenta | a bark=un barco (antiguo) | a sickle=una hoz | the edge of doom=el fin del mundo | worth=valor
+> Do you agree that real love never changes, or does it change and survive?
+~ Does love change with time? Is that good or bad?
+
 ## romcom | Why rom-coms work | El truco detrás de las comedias románticas | club
 . A romantic comedy asks one question: how will these two people get past their problem? We already know they'll end up together, so the fun is in the how.
 . In 1934, It Happened One Night showed the recipe. A runaway heiress and a reporter travel together, argue all the way, and fall in love. It won all five of the biggest Oscars.
@@ -241,4 +314,37 @@ window.LECTURAS_TXT = String.raw`
 % to be allowed to=tener permiso de | solitude=soledad | realistic=realista | a feeling=un sentimiento
 > If your feelings went into your cooking, what would people feel at your table today?
 ~ You cook today. What emotion is in the food?
+
+## clueless | The secret inside Clueless | Emma, de 1815 a un clóset de los noventa | tienda
+. In 1815, Jane Austen published Emma, the story of a rich and clever young woman who is sure she can organize everybody's love life.
+. In 1995, the director Amy Heckerling moved that idea to a high school in Beverly Hills. She had read the novel in college, and the result was Clueless. There are no carriages in it, but there is a lot of yellow plaid.
+. Thirty years later, the film entered the National Film Registry in the United States. Almost two hundred years between them, and both heroines make the same mistake: they understand everyone except themselves.
+* emma,austen,1815,novel,rich,clever,love = de qué trata la novela
+* clueless,1995,heckerling,high school,beverly hills,director,movie,film = cómo se volvió película
+* mistake,understand,themselves,same,both,registry = qué tienen en común
+% a heroine=una protagonista | a carriage=un carruaje | plaid=tela a cuadros | clueless=despistado
+> Which old story would you move to today, and where would it happen?
+~ Choose an old story. Put it in today's world. What changes?
+
+## mujercitas | Four sisters and a deadline | Cómo nació Mujercitas | dedica
+. In 1868, a publisher in Boston asked Louisa May Alcott for a story for girls. She wrote about what she knew: her own family.
+. Louisa had three sisters, Anna, Elizabeth and May. They became Meg, Beth and Amy, and Louisa put a lot of herself into Jo, the one who writes.
+. Little Women was such a success that a second part came out in 1869. The book paid the family's bills, and readers still argue about who Jo should have loved.
+* publisher,boston,1868,girls,asked,story = cómo empezó
+* sisters,anna,elizabeth,may,meg,beth,amy,jo,family = quiénes son las hermanas
+* success,second,1869,money,bills,argue,readers = qué pasó después
+% a publisher=una editorial, un editor | success=éxito | to argue=discutir | bills=cuentas
+> Which sister would you be: the responsible one, the writer, the quiet one or the artist?
+~ Are you responsible, creative, quiet or artistic? Why?
+
+## sorjuana | A poet with a library | Sor Juana, la que no dejó de leer | librero
+. Juana Inés was born in a small town in Mexico in the middle of the seventeenth century. As a girl, she hid to read the books in her grandfather's house.
+. She became famous at the court in Mexico City, and then she entered a convent. There she had something most women couldn't have: a study, a library, and time to write.
+. When a bishop criticized her for studying, she answered with a brilliant letter defending a woman's right to learn. She died in 1695, taking care of her sisters in the convent during an epidemic.
+* mexico,girl,read,books,grandfather,hid,born = cómo fue de niña
+* court,convent,library,study,write,famous = por qué entró al convento
+* bishop,letter,right,learn,women,study,died,1695 = qué defendió
+% a convent=un convento | a bishop=un obispo | a right=un derecho | the court=la corte | brilliant=brillante
+> What would you study if you had a library and all the time in the world?
+~ You have free time and many books. What do you want to learn?
 `;

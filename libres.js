@@ -194,4 +194,84 @@ window.LIBRES_TXT = String.raw`
 % a title=un título | it begins with=empieza con | once=una vez
 ! I'd call it The Last Table. The story begins with a waiter who is waiting for them to leave so he can go home.
 & I could see it better with my eyes closed. That's the best compliment I know. Thank you.
+
+== l-casa | Home and routines | Tu casa, tus manías y tus domingos | libre | Theo | us-m | depa
+: Sin guion. Lo de todos los días también se cuenta, y es lo que más se usa.
+> Give me a tour with words. What does the room you're in look like right now?
+~ Describe the room. What do you see?
+@ Mine has one plant, one chair and a lot of plans.
++ There's a… next to… | On the wall… | It's a bit…
+% next to=junto a | messy=desordenado | a shelf=una repisa | cozy=acogedor
+! There's a bed next to the window and a shelf full of books. It's a bit messy, but it's cozy.
+> What's a habit you have at home that would surprise people?
+~ What strange or special thing do you always do at home?
+@ I clean when I'm angry. My kitchen is spotless this week.
++ I always… before… | It's a bit weird, but… | I can't… without…
+% a habit=un hábito | weird=raro | to clean up=recoger, limpiar | to get rid of=deshacerse de
+! It's a bit weird, but I always check the door twice before I go to bed. I can't sleep without doing it.
+> Something breaks at home: the shower, the light, the internet. What do you do first?
+~ A thing is broken at home. What do you do?
+@ I turn it off and on again. Then I call my dad.
++ First, I'd try to… | I'd call… | If that doesn't work, …
+% to break down=descomponerse | to fix=arreglar | a leak=una fuga | to turn off=apagar
+! First, I'd look for a video to fix it myself. If that doesn't work, I'd call my dad or a plumber.
+> How do you share the work at home? Who does what, and who pretends not to see it?
+~ Who cleans? Who cooks? Who does nothing?
+@ My last roommate said he was "allergic to sponges".
++ I usually… and… does… | Nobody wants to… | We take turns to…
+% to take turns=turnarse | to sweep=barrer | to take out the trash=sacar la basura | to do the dishes=lavar los trastes
+! My mom cooks, and I do the dishes. Nobody wants to take out the trash, so we take turns.
+> Describe a perfect Sunday at home, from the moment you open your eyes.
+~ Your perfect Sunday at home: what happens?
+@ Silence until ten. Then pancakes. Then more silence, but happier.
++ I'd wake up… | In the afternoon, … | By the evening…
+% lazy=flojo, relajado | in the afternoon=en la tarde | to lie down=acostarse | to do nothing=no hacer nada
+! I'd wake up late and have breakfast in bed. In the afternoon, I'd lie down and watch a movie, and by the evening I'd cook something simple.
+> If you could change one thing about your home tomorrow, with no budget limit, what would it be?
+~ You have a lot of money. What do you change in your house?
+@ A bathtub. I've planned the whole thing, down to the candle.
++ I'd get a bigger… | I'd paint… | I've always wanted…
+% a bathtub=una tina | to paint=pintar | spacious=espacioso | a balcony=un balcón
+! I'd get a balcony with plants and a small table. I've always wanted to have coffee outside in the morning.
+& Nice tour. I didn't need photos, your words were enough. See you around, neighbor.
+
+== l-planes | Plans and dreams | Lo que quieres hacer, sin pena | libre | June | us-f | diner
+: Sin guion. June pregunta por tus planes, los grandes y los chiquitos, y se emociona con todos.
+> Okay, dream big for a second. If nothing could go wrong, what would you do this year?
+~ This year, everything is possible. What do you want to do?
+@ Open a tiny bakery that only makes one thing, and change the thing every week.
++ If nothing could go wrong, I'd… | I've been thinking about… | I'd finally…
+% to dream big=soñar en grande | finally=por fin | to go wrong=salir mal | a goal=una meta
+! If nothing could go wrong, I'd travel alone for a month. I've been thinking about it for years, and I'd finally do it.
+> What's the first small step? Something you could do before Friday.
+~ What small thing can you do this week for that dream?
+@ For me, it was buying flour. Very brave of me.
++ I could start by… | The first step would be… | By Friday, I'll…
+% a step=un paso | to start by=empezar por | to put off=posponer | to sign up=inscribirse
+! I could start by looking at prices. By Friday, I'll choose three places. I always put it off, so I need a date.
+> What usually stops you? Be honest, I've got coffee and time.
+~ Why don't you do it? What is the problem?
+@ I wait until I feel ready. I've never felt ready, not once.
++ What stops me is… | I'm afraid that… | I keep telling myself…
+% to hold back=detener, frenar | ready=listo | an excuse=un pretexto | doubt=duda
+! What stops me is money, but also fear. I keep telling myself that it isn't the right moment, and that's just an excuse.
+> Who would be the first person you'd tell if it worked?
+~ Your dream is real now. Who do you call first?
+@ My mother. She'd say "I knew it", even though she didn't.
++ The first person would be… | They'd probably say… | We'd celebrate by…
+% to celebrate=celebrar | proud=orgulloso | to scream=gritar | supportive=que apoya
+! The first person would be my best friend. She'd scream, and then she'd ask for all the details. We'd celebrate by going out to dance.
+> Where would you like to be living in ten years? Describe the street, the noise, the smell.
+~ In ten years, where do you live? What is it like?
+@ Somewhere I can walk to the bread.
++ I imagine a place where… | There'd be… | It would smell like…
+% walkable=que se recorre a pie | noisy=ruidoso | peaceful=tranquilo | nearby=cerca
+! I imagine a small apartment with a lot of light. There'd be trees in the street, and it would smell like bread in the morning.
+> Last one. What's something you've already done that the younger you would never believe?
+~ What did you do that surprises the little you?
+@ Little me was scared of the phone. Now I talk for a living!
++ She'd never believe that… | Back then, I couldn't… | I'm proud that…
+% younger me=mi yo de antes | to achieve=lograr | to overcome=superar | brave=valiente
+! She'd never believe that I speak English with strangers. Back then, I couldn't say my name without turning red.
+& I'm going to ask you about that first step next time. I have a very good memory, and this napkin.
 `;
